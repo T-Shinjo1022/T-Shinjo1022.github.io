@@ -8,7 +8,7 @@ lab-website/
 ├── access.html
 ├── papers.html
 ├── career.html
-├── professor.html
+├── profile.html
 ├── seminar/
 │   ├── vr.html
 │   ├── design.html
@@ -24,7 +24,7 @@ lab-website/
 │   ├── access.css
 │   ├── papers.css
 │   ├── career.css
-│   ├── professor.css
+│   ├── profile.css
 │   ├── seminar.css
 │   ├── vr.css
 │   ├── design.css
