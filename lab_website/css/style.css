@@ -1063,7 +1063,7 @@ footer {
 /* COMPACT-LAYOUT END */
 
 /* LAB-NAVIGATION START */
-/* すべての画面幅で9項目を直接表示する。文字サイズは縮小しない。 */
+/* 共通ナビゲーション：PCは文字、1024px以下は折りたたみ。 */
 header:has(.lab-site-nav) {
     height: auto;
     min-height: 60px;
@@ -1076,8 +1076,7 @@ header:has(.lab-site-nav) .head-inner {
     justify-content: space-between;
 }
 header:has(.lab-site-nav) .mobile-button { display: none; }
-header .lab-site-nav,
-header .lab-site-nav.open {
+header .lab-site-nav, header .lab-site-nav.open {
     display: flex;
     position: static;
     flex-direction: row;
@@ -1096,31 +1095,21 @@ header .lab-site-nav a {
     white-space: nowrap;
 }
 header .lab-site-nav a[aria-current="page"] { color: var(--blue, #126bec); }
-@media (max-width: 1050px) {
-    header:has(.lab-site-nav) .head-inner { justify-content: flex-start; }
-    header .lab-site-nav { width: 100%; }
-}
-@media (max-width: 780px) {
-    header .lab-site-nav a { font-size: 13px; padding: 7px 0; }
-    header .lab-site-nav { gap: 2px 14px; }
-    header:has(.lab-site-nav) .head-inner { width: calc(100% - 28px); }
-}
-
-
-/* スマートフォン用ハンバーガーメニュー */
-@media (max-width: 780px) {
+@media (max-width: 1024px) {
     header:has(.lab-site-nav) {
         height: 60px;
         min-height: 60px;
         padding: 0;
     }
-
     header:has(.lab-site-nav) .head-inner {
+        width: calc(100% - 28px);
         flex-wrap: nowrap;
         justify-content: space-between;
         align-items: center;
+        gap: 8px;
     }
-
+    header:has(.lab-site-nav) .brand { min-width: 0; flex-shrink: 1; }
+    header:has(.lab-site-nav) .brand small { overflow-wrap: anywhere; }
     header:has(.lab-site-nav) .mobile-button {
         display: block;
         flex-shrink: 0;
@@ -1128,37 +1117,30 @@ header .lab-site-nav a[aria-current="page"] { color: var(--blue, #126bec); }
         line-height: 1;
         padding: 10px 12px;
     }
-
-    header .lab-site-nav {
-        display: none;
+    header .lab-site-nav, header .lab-site-nav.open {
         position: absolute;
         top: 100%;
         left: 0;
         right: 0;
         width: 100%;
         flex-direction: column;
+        flex-wrap: nowrap;
         align-items: stretch;
         gap: 0;
         padding: 10px 24px 18px;
-        background: #ffffff;
-        box-shadow: 0 12px 24px rgba(16, 37, 65, 0.12);
+        background: #fff;
+        box-shadow: 0 12px 24px rgba(16, 37, 65, .12);
+        max-height: calc(100vh - 60px);
         max-height: calc(100dvh - 60px);
         overflow-y: auto;
     }
-
-    header .lab-site-nav.open {
-        display: flex;
-    }
-
+    header .lab-site-nav:not(.open) { display: none; }
+    header .lab-site-nav.open { display: flex; }
     header .lab-site-nav a {
         font-size: 14px;
         padding: 12px 5px;
         border-bottom: 1px solid var(--line);
     }
-
-    header .lab-site-nav a:last-child {
-        border-bottom: none;
-    }
+    header .lab-site-nav a:last-child { border-bottom: none; }
 }
-
 /* LAB-NAVIGATION END */

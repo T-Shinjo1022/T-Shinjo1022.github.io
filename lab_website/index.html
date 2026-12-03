@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width,initial-scale=1">
         <meta name="description" content="山口大学 長研究室。大きさと角度の見え方を体験し、人の知覚と映像について考える。">
         <title>長研究室 | 見える、その先へ。</title>
-        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/style.css?v=mobile-experience-2">
         <link rel="stylesheet" href="css/home.css">
     </head>
     <body>
@@ -73,11 +73,11 @@
                                 <h3>遠近感と大きさの錯視</h3>
                                 <p>Perspective &amp; size perception</p>
                             </div>
-                            <span class="exp-tag">● INTERACTIVE 3D</span>
+                            <button type="button" class="small-action" id="demoFullscreen" aria-controls="demoStage" aria-expanded="false">⛶ 全画面表示</button>
                         </div>
                         <div class="exp-canvas-wrap" id="demoStage">
+                            <button type="button" id="demoFullscreenExit" class="home-demo-exit" hidden aria-label="全画面表示を終了">✕ 閉じる</button>
                             <div class="exp-loading" id="loading">3D空間を読み込み中…</div>
-                            <div class="scene-title" id="sceneTitle">廊下の背景あり</div>
                         </div>
                         <div class="exp-below">
                             <div>
