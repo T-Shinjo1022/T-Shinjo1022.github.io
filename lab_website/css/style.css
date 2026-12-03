@@ -1061,3 +1061,48 @@ footer {
     main .events-card { padding: 20px 21px; }
 }
 /* COMPACT-LAYOUT END */
+
+/* LAB-NAVIGATION START */
+/* すべての画面幅で9項目を直接表示する。文字サイズは縮小しない。 */
+header:has(.lab-site-nav) {
+    height: auto;
+    min-height: 60px;
+    padding: 10px 0;
+}
+header:has(.lab-site-nav) .head-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    justify-content: space-between;
+}
+header:has(.lab-site-nav) .mobile-button { display: none; }
+header .lab-site-nav,
+header .lab-site-nav.open {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px clamp(12px, 1.2vw, 20px);
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    max-height: none;
+    overflow: visible;
+}
+header .lab-site-nav a {
+    font-size: 12px;
+    padding: 6px 0;
+    white-space: nowrap;
+}
+header .lab-site-nav a[aria-current="page"] { color: var(--blue, #126bec); }
+@media (max-width: 1050px) {
+    header:has(.lab-site-nav) .head-inner { justify-content: flex-start; }
+    header .lab-site-nav { width: 100%; }
+}
+@media (max-width: 780px) {
+    header .lab-site-nav a { font-size: 13px; padding: 7px 0; }
+    header .lab-site-nav { gap: 2px 14px; }
+    header:has(.lab-site-nav) .head-inner { width: calc(100% - 28px); }
+}
+/* LAB-NAVIGATION END */
