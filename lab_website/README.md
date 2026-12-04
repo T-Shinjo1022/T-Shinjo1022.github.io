@@ -5,14 +5,72 @@
 ## ファイル構成
 
 ```text
-nagai-lab-homepage/
-├── index.html              # HOME（構造）
+lab-website/
+├── index.html                 # HOME（A）
+├── lab.html                   # 研究室紹介（B）
+├── members.html               # メンバー（E）
+├── seminar.html               # ゼミ一覧（A）
+├── events.html                # イベント（D）
+├── join.html                  # 配属希望者向け（E）
+├── access.html                # アクセス（C）
+├── papers.html                # 論文・研究業績（E）
+├── career.html                # 進路（C）
+├── profile.html               # 教員個人紹介（A、独立ページ化は要確認）
+│
+├── seminar/
+│   ├── vr.html                # VRゼミ（A）
+│   ├── design.html            # デザインゼミ（C）
+│   ├── motion.html            # モーションゼミ（D）
+│   └── m-sharp.html           # モーションシャープニングゼミ（B）
+│
 ├── css/
-│   └── style.css           # HOMEデザイン / レスポンシブ表示
+│   ├── common.css            # 全ページ共通（A）
+│   ├── home.css              # HOME専用（A）
+│   ├── lab.css               # 研究室紹介専用（B）
+│   ├── members.css           # メンバー専用（E）
+│   ├── events.css            # イベント専用（D）
+│   ├── join.css              # 配属希望者向け専用（E）
+│   ├── access.css            # アクセス専用（C）
+│   ├── papers.css            # 論文・研究業績専用（E）
+│   ├── career.css            # 進路専用（C）
+│   ├── profile.css           # 教員個人紹介専用（A、要確認）
+│   ├── seminar.css           # ゼミページ共通（A）
+│   ├── vr.css                # VRゼミ専用（A）
+│   ├── design.css            # デザインゼミ専用（C）
+│   ├── motion.css            # モーションゼミ専用（D）
+│   └── m-sharp.css           # モーションシャープニング専用（B）
+│
 ├── js/
-│   ├── main.js             # スマホメニュー、2種類の錯視
-│   └── illusion3d.js       # Three.js廊下CG、直方体、スライダー、PNG保存
-└── README.md               # この説明書
+│   ├── common.js             # 共通ナビゲーション等（A）
+│   └── home.js               # HOMEの錯視体験等（A）
+│   # ページ専用JSが必要な場合のみ、ページ名.jsを追加
+│
+├── images/
+│   ├── common/               # 共通ロゴなど（A）
+│   ├── home/                 # HOME用（A）
+│   ├── lab/                  # 研究室紹介用（B）
+│   ├── members/              # メンバー用（E）
+│   ├── events/               # イベント用（D）
+│   ├── join/                 # 配属希望者向け用（E）
+│   ├── access/               # アクセス用（C）
+│   ├── papers/               # 論文・研究業績用（E）
+│   ├── career/               # 進路用（C）
+│   ├── professor/            # 教員個人紹介用（A、要確認）
+│   └── seminar/
+│       ├── vr/               # VRゼミ用（A）
+│       ├── design/           # デザインゼミ用（C）
+│       ├── motion/           # モーションゼミ用（D）
+│       └── m-sharp/          # モーションシャープニング用（B）
+│
+├── docs/                     # 設計書・開発ルール（既存資料を維持）
+│   ├── common/
+│   │   ├── 共通開発ルール.md
+│   │   ├── 役割分担と進行管理.md
+│   │   ├── ファイル構成と命名規則.md   # この文書
+│   │   └── AI依頼テンプレート.md
+│   ├── pages/                # 各ページの設計書
+│   └── design-guide.md       # 共通デザイン仕様（Aが管理）
+└── README.md
 ```
 
 ## 動作確認

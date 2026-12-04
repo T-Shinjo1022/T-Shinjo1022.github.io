@@ -43,3 +43,102 @@
     .seminar-card-body { padding: 20px; }
     .seminar-mobile-break { display: initial; }
 }
+
+
+/* SEMINAR-CONNECTIONS START */
+.seminar-connections, .seminar-grades {
+    padding: 48px 0;
+    scroll-margin-top: 100px;
+}
+.seminar-connections h2, .seminar-grades h2 {
+    font-size: clamp(24px, 3vw, 36px);
+    margin: 8px 0 20px;
+}
+.seminar-connection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+.seminar-connection-card {
+    padding: 24px;
+    border: 1px solid #dce8f7;
+    border-radius: 18px;
+    background: #edf5ff;
+}
+.seminar-connection-card h3 {
+    margin: 12px 0 8px;
+    font-size: 23px;
+}
+.seminar-connection-card p, .seminar-grades > .container > p {
+    color: var(--sub);
+    line-height: 1.8;
+    margin: 0 0 16px;
+}
+.seminar-axis {
+    font-size: 13px;
+    font-weight: 750;
+    color: #21518b;
+}
+.seminar-connection-card a {
+    color: #21518b;
+    font-weight: 750;
+    text-decoration: underline;
+}
+.seminar-horizontal {
+    background: #fff6e9;
+    border-color: #f0dfc5;
+}
+.seminar-horizontal .seminar-axis, .seminar-horizontal a {
+    color: #99520e;
+}
+.seminar-grades {
+    background: #f8fafc;
+}
+@media (max-width: 780px) {
+    .seminar-connection-grid { grid-template-columns: 1fr; }
+    .seminar-connections, .seminar-grades { padding: 32px 0; }
+    .seminar-connection-card { padding: 20px; }
+}
+/* SEMINAR-CONNECTIONS END */
+/* SEMINAR-DETAIL START */
+.seminar-card {
+    position: relative;
+    transition: box-shadow .2s, border-color .2s;
+}
+.seminar-card:has(.seminar-card-link):hover,
+.seminar-card:focus-within {
+    border-color: var(--blue);
+    box-shadow: 0 12px 32px #126bec20;
+}
+.seminar-card-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+}
+.seminar-detail-section {
+    padding-block: 40px 60px;
+}
+.seminar-detail-section h2 {
+    font-size: 23px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 10px;
+    margin: 30px 0 12px;
+}
+.seminar-detail-section p {
+    color: var(--sub);
+}
+.seminar-detail-media {
+    background: var(--pale);
+    border: 1px dashed var(--line);
+    border-radius: 12px;
+    padding: 40px 16px;
+    text-align: center;
+    color: var(--sub);
+}
+.seminar-detail-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+/* SEMINAR-DETAIL END */

@@ -227,7 +227,7 @@ try {
         document.getElementById('experimentStatus').textContent = capped
             ? `${status} ※天井を超えないよう自動縮小しています。`
             : status;
-        document.getElementById('sceneTitle').textContent = background ? '廊下の背景あり' : '背景なし';
+
 
         renderer.render(background ? scene : emptyScene, camera);
         heroRenderer.render(scene, heroCamera);
@@ -241,24 +241,6 @@ try {
     canvas.style.touchAction = 'none';
     canvas.style.cursor = 'default';
 
-    const dragHint = document.createElement('div');
-    dragHint.textContent = '青・オレンジの直方体をドラッグして重ねられます';
-    dragHint.setAttribute('aria-hidden', 'true');
-    Object.assign(dragHint.style, {
-        position: 'absolute',
-        right: '12px',
-        bottom: '12px',
-        zIndex: '3',
-        pointerEvents: 'none',
-        background: 'rgba(255,255,255,.91)',
-        color: '#284f7f',
-        padding: '7px 10px',
-        borderRadius: '8px',
-        fontSize: '11px',
-        fontWeight: '700',
-        maxWidth: 'calc(100% - 24px)'
-    });
-    stage.append(dragHint);
 
     function faceAtPointer(event) {
         const bounds = canvas.getBoundingClientRect();

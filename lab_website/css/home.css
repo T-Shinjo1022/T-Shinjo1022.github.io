@@ -1,0 +1,164 @@
+/* HOME専用：研究へのつながりと道路画像の角度錯視 */
+.home-research-note {
+    margin-top: 24px;
+    padding: 24px 28px;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--blue);
+    border-radius: 14px;
+    background: var(--pale);
+}
+.home-research-note h3 {
+    margin: 6px 0 8px;
+    font-size: 19px;
+}
+.home-research-note p {
+    margin: 0;
+    color: var(--sub);
+    font-size: 14px;
+    line-height: 1.9;
+}
+.home-angle {
+    scroll-margin-top: 76px;
+}
+.home-angle-card {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 30px;
+    align-items: center;
+    padding: 28px;
+}
+.home-angle-figure {
+    margin: 0;
+    min-width: 0;
+}
+.home-angle-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+.home-angle-figure figcaption {
+    margin-top: 10px;
+    font-size: 12px;
+    color: var(--sub);
+}
+.home-angle-content {
+    min-width: 0;
+}
+.home-angle-content h3 {
+    font-size: clamp(20px, 2.4vw, 28px);
+    line-height: 1.5;
+    margin: 10px 0;
+}
+.home-angle-content p {
+    font-size: 14px;
+    color: var(--sub);
+    line-height: 1.9;
+}
+.home-angle-answer {
+    margin-top: 18px;
+    padding: 16px 20px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--pale);
+}
+.home-angle-answer strong {
+    font-size: 32px;
+    color: var(--blue);
+}
+.home-angle-answer p {
+    margin: 4px 0 0;
+}
+@media (max-width: 780px) {
+    .home-angle-card {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 18px;
+    }
+    .home-research-note {
+        padding: 18px;
+    }
+}
+
+/* HOME-COMPACT START */
+.home-page-directory { background: var(--pale); }
+.home-page-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 26px;
+}
+.home-page-link {
+    font-size: 15px;
+    font-weight: 760;
+    padding: 7px 0;
+    color: var(--ink);
+}
+a.home-page-link:hover { color: var(--blue); text-decoration: underline; }
+@media (min-width: 781px) {
+    .hero-media-wrapper { width: 75%; margin-inline: auto; }
+    .exp-canvas-wrap { width: 75%; margin-inline: auto; }
+    .home-research-note { margin-top: 18px; padding: 18px 21px; }
+}
+/* 長錯視は縮小前のレイアウトを維持する。 */
+.home-angle-figure { width: 100%; margin: 0; }
+.home-angle-figure img { width: 100%; height: auto; }
+@media (min-width: 781px) {
+    .home-angle-card { gap: 30px; padding: 28px; }
+}
+/* HOME-COMPACT END */
+
+/* HOME-FULLSCREEN START */
+#demoStage .home-demo-exit {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    z-index: 5;
+    border: 1px solid #dce8f7;
+    border-radius: 8px;
+    background: #fff;
+    color: #102541;
+    font-size: 13px;
+    padding: 8px 12px;
+}
+#demoStage .home-demo-exit[hidden] { display: none; }
+@media (max-width: 780px) {
+    #experience > .container { width: calc(100% - 12px); }
+    #demoStage { width: calc(100% - 8px); margin-inline: auto; }
+}
+/* Native fullscreen and in-page fallback: fit the whole 16:9 view without cropping. */
+#demoStage:fullscreen,
+#demoStage.home-demo-expanded {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    margin: 0;
+    border-radius: 0;
+    aspect-ratio: auto;
+    background: #101827;
+}
+#demoStage:fullscreen canvas,
+#demoStage.home-demo-expanded canvas {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+/* JS sizes the render surface to these actual stage dimensions (16:9). */
+#demoStage.home-demo-expanded {
+    inset: auto;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    width: min(100vw, calc(100dvh * 16 / 9));
+    height: min(100dvh, calc(100vw * 9 / 16));
+    box-shadow: 0 0 0 200vmax #101827;
+}
+body.home-demo-lock { overflow: hidden; }
+/* HOME-FULLSCREEN END */
