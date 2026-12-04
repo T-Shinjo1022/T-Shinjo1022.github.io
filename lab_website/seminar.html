@@ -3,24 +3,27 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width,initial-scale=1">
-        <meta name="description" content="山口大学 長研究室の4つのゼミを紹介します。">
+        <meta name="description" content="山口大学 長研究室の分野別ゼミと学年別ゼミを紹介します。">
         <title>ゼミ紹介 | 長研究室</title>
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="css/seminar.css">
+        <link rel="stylesheet" href="css/style.css?v=mobile-experience-2">
+        <link rel="stylesheet" href="css/seminar.css?v=connections-1">
     </head>
     <body>
         <header>
             <div class="head-inner">
                 <a class="brand" href="index.html" aria-label="長研究室 ホームへ"><span class="brand-mark" aria-hidden="true"></span><span><strong>長研究室</strong><small>OSA LABORATORY · YAMAGUCHI UNIVERSITY</small></span></a>
                 <button class="mobile-button" id="menuButton" aria-expanded="false" aria-controls="navigation" aria-label="メニューを開く">☰</button>
-                <nav class="nav" id="navigation" aria-label="メインナビゲーション">
-                    <a href="index.html">HOME</a>
-                    <span class="seminar-nav-pending" title="準備中">研究室紹介</span>
-                    <span class="seminar-nav-pending" title="準備中">メンバー</span>
-                    <a href="seminar.html" class="nav-active" aria-current="page">ゼミ紹介</a>
+                <nav class="nav lab-site-nav" id="navigation" aria-label="メインナビゲーション">
+                    <a href="index.html">ホーム</a>
+                    <a href="lab.html">研究室紹介</a>
+                    <a href="members.html">メンバー</a>
+                    <a href="seminar.html" class="nav-active" aria-current="page">ゼミ</a>
                     <a href="events.html">イベント</a>
-                    <span class="seminar-nav-pending" title="準備中">アクセス</span>
-                    <span class="nav-cta seminar-nav-pending" title="準備中">配属希望の方へ ↗</span>
+                    <a href="career.html">進路</a>
+                    <a href="papers.html">論文</a>
+                    <a href="profile.html">教員紹介</a>
+                    <a href="join.html">配属希望の方へ</a>
+                    <a href="access.html">お問い合わせ</a>
                 </nav>
             </div>
         </header>
@@ -29,16 +32,38 @@
                 <div class="container seminar-hero-inner">
                     <nav class="seminar-breadcrumb" aria-label="パンくずリスト"><a href="index.html">HOME</a><span aria-hidden="true">/</span><span aria-current="page">ゼミ紹介</span></nav>
                     <span class="eyebrow"><i></i> SEMINARS</span>
-                    <h1 id="seminar-title">「見る」を、<br class="seminar-mobile-break"><em>さまざまな視点</em>から。</h1>
-                    <p>長研究室の4つのゼミを紹介します。<br>気になる分野から、研究室での学びを知ってみましょう。</p>
+                    <h1 id="seminar-title">分野を深め、<br class="seminar-mobile-break"><em>学年を越えて</em>つながる。</h1>
+                    <p>長研究室では、分野別ゼミと学年別ゼミを通じて、<br>学年を越えた縦のつながりと、同期との横のつながりを大切にしています。</p>
                     <a class="btn-primary" href="#seminar-list">ゼミ一覧を見る <span aria-hidden="true">↓</span></a>
                 </div>
             </section>
+            <!-- SEMINAR-CONNECTIONS START -->
+            <section class="seminar-connections" aria-labelledby="connections-title">
+                <div class="container">
+                    <div class="micro">01 / ゼミの仕組み</div>
+                    <h2 id="connections-title">縦と横、2つのつながり</h2>
+                    <div class="seminar-connection-grid">
+                        <article class="seminar-connection-card">
+                            <span class="seminar-axis">↕ 縦のつながり</span>
+                            <h3>分野別ゼミ</h3>
+                            <p>同じ研究分野に関心を持つ学生が、学年の垣根を越えてつながるゼミです。先輩や後輩と研究について考える機会になります。</p>
+                            <a href="#seminar-list">4つの分野別ゼミを見る ↓</a>
+                        </article>
+                        <article class="seminar-connection-card seminar-horizontal">
+                            <span class="seminar-axis">↔ 横のつながり</span>
+                            <h3>学年別ゼミ</h3>
+                            <p>同じ学年の学生が、研究分野の違いを越えてつながるゼミです。同期と研究について考える機会になります。</p>
+                            <a href="#grade-seminars">B4・M1ゼミを見る ↓</a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <!-- SEMINAR-CONNECTIONS END -->
             <section class="seminar-list-section" id="seminar-list" aria-labelledby="seminar-list-title">
                 <div class="container">
                     <div class="seminar-list-heading">
-                        <div><div class="micro">01 / SEMINAR LIST</div><h2 id="seminar-list-title">4つのゼミ</h2></div>
-                        <p>各ゼミの目的・テーマ・活動の様子は、詳細ページで順次紹介します。</p>
+                        <div><div class="micro">02 / 分野別ゼミ</div><h2 id="seminar-list-title">4つの分野別ゼミ</h2></div>
+                        <p>学年を越えて、同じ分野の研究について考えます。</p>
                     </div>
                     <div class="seminar-grid">
                     <article class="seminar-card" id="vr">
@@ -53,8 +78,8 @@
                             <h3>VRゼミ</h3>
                             <!-- 分野の一般的な説明。ゼミ固有の内容は担当者確認後に更新。 -->
                             <p>仮想空間を通じて、見える世界について考える分野です。</p>
-                            <!-- 詳細ページ完成後: <a class="seminar-detail-link" href="seminar/vr.html">詳しく見る <span aria-hidden="true">→</span></a> -->
-                            <span class="seminar-detail-pending">詳細ページ準備中 <span aria-hidden="true">→</span></span>
+                            
+                            <a class="seminar-detail-link seminar-card-link" href="seminar/vr.html" aria-label="VRゼミの詳細を見る">詳しく見る <span aria-hidden="true">→</span></a>
                         </div>
                     </article>
                     <article class="seminar-card" id="m-sharp">
@@ -69,8 +94,8 @@
                             <h3>モーションシャープニングゼミ</h3>
                             <!-- 分野の一般的な説明。ゼミ固有の内容は担当者確認後に更新。 -->
                             <p>モーションシャープニングとは、動く対象の見え方や鮮明さに関わる現象です。</p>
-                            <!-- 詳細ページ完成後: <a class="seminar-detail-link" href="seminar/m-sharp.html">詳しく見る <span aria-hidden="true">→</span></a> -->
-                            <span class="seminar-detail-pending">詳細ページ準備中 <span aria-hidden="true">→</span></span>
+                            
+                            <a class="seminar-detail-link seminar-card-link" href="seminar/m-sharp.html" aria-label="モーションシャープニングゼミの詳細を見る">詳しく見る <span aria-hidden="true">→</span></a>
                         </div>
                     </article>
                     <article class="seminar-card" id="design">
@@ -85,8 +110,8 @@
                             <h3>デザインゼミ</h3>
                             <!-- 分野の一般的な説明。ゼミ固有の内容は担当者確認後に更新。 -->
                             <p>色や形など、デザインと人の感じ方に関わる分野です。</p>
-                            <!-- 詳細ページ完成後: <a class="seminar-detail-link" href="seminar/design.html">詳しく見る <span aria-hidden="true">→</span></a> -->
-                            <span class="seminar-detail-pending">詳細ページ準備中 <span aria-hidden="true">→</span></span>
+                            
+                            <a class="seminar-detail-link seminar-card-link" href="seminar/design.html" aria-label="デザインゼミの詳細を見る">詳しく見る <span aria-hidden="true">→</span></a>
                         </div>
                     </article>
                     <article class="seminar-card" id="motion">
@@ -101,16 +126,35 @@
                             <h3>モーションゼミ</h3>
                             <!-- 分野の一般的な説明。ゼミ固有の内容は担当者確認後に更新。 -->
                             <p>モーションとは動きのこと。動きの見え方に関わる分野です。</p>
-                            <!-- 詳細ページ完成後: <a class="seminar-detail-link" href="seminar/motion.html">詳しく見る <span aria-hidden="true">→</span></a> -->
-                            <span class="seminar-detail-pending">詳細ページ準備中 <span aria-hidden="true">→</span></span>
+                            
+                            <a class="seminar-detail-link seminar-card-link" href="seminar/motion.html" aria-label="モーションゼミの詳細を見る">詳しく見る <span aria-hidden="true">→</span></a>
                         </div>
                     </article>
                     </div>
                 </div>
             </section>
+            <section class="seminar-grades" id="grade-seminars" aria-labelledby="grade-title">
+                <div class="container">
+                    <div class="micro">03 / 学年別ゼミ</div>
+                    <h2 id="grade-title">同じ学年の仲間とつながる</h2>
+                    <p>研究分野にかかわらず、同じ学年の学生が集まるゼミです。</p>
+                    <div class="seminar-connection-grid">
+                        <article class="seminar-connection-card seminar-horizontal">
+                            <span class="seminar-axis">学部4年生</span>
+                            <h3>B4ゼミ</h3>
+                            <p>学部4年生の学年別ゼミです。</p>
+                        </article>
+                        <article class="seminar-connection-card seminar-horizontal">
+                            <span class="seminar-axis">修士1年生</span>
+                            <h3>M1ゼミ</h3>
+                            <p>修士1年生の学年別ゼミです。</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
             <section class="seminar-next">
                 <div class="container seminar-next-inner">
-                    <div><div class="micro">02 / EXPERIENCE</div><h2>見え方の不思議を、体験してみる。</h2><p>HOMEでは、錯視を操作しながら体験できます。</p></div>
+                    <div><div class="micro">04 / EXPERIENCE</div><h2>見え方の不思議を、体験してみる。</h2><p>HOMEでは、錯視を操作しながら体験できます。</p></div>
                     <a class="btn-ghost" href="index.html#experience">錯視を体験する <span aria-hidden="true">↗</span></a>
                 </div>
             </section>

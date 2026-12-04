@@ -1026,3 +1026,121 @@ footer {
     width: 100%;
     height: 100%;
 }
+
+/* COMPACT-LAYOUT START */
+/* 文字サイズは変更せず、PCの余白を約75%にする。 */
+@media (min-width: 781px) {
+    header { height: 60px; }
+    .brand-mark { width: 34px; height: 34px; }
+    .brand-mark:before { top: 12px; }
+    .brand-mark:after { left: 12px; right: 12px; }
+    .head-inner { gap: 16px; }
+    .nav { gap: 18px; }
+    .nav .nav-cta { padding: 9px 13px; }
+    .hero { padding: 58px 0 50px; }
+    .hero-grid { gap: 32px; }
+    .hero h1 { margin: 19px 0; }
+    .hero-actions { margin-top: 22px; }
+    .scroll-hint { margin-top: 45px; }
+    .intro-line { padding: 29px 0; }
+    .section { padding: 79px 0; }
+    .section-head { margin-bottom: 33px; }
+    .exp-top, .exp-below { padding: 17px 20px; }
+    .exp-footer { padding: 14px 0 17px; }
+    .closing { padding: 56px 0; }
+    footer { padding: 24px 0; }
+    main .seminar-list-section { padding: 54px 0 65px; }
+    main .seminar-breadcrumb { margin-bottom: 36px; }
+    main .seminar-card-body { padding: 18px 20px; }
+    main .seminar-next { padding: 39px 0; }
+    main .career-hero { min-height: 323px; }
+    main .career-section { padding: 66px 0; }
+    main .career-overview-card { padding: 26px; }
+    main .career-example { min-height: 180px; padding: 20px; }
+    main .events-hero { padding: 42px 0 48px; }
+    main .events-card { padding: 20px 21px; }
+}
+/* COMPACT-LAYOUT END */
+
+/* LAB-NAVIGATION START */
+/* 共通ナビゲーション：PCは文字、1024px以下は折りたたみ。 */
+header:has(.lab-site-nav) {
+    height: auto;
+    min-height: 60px;
+    padding: 10px 0;
+}
+header:has(.lab-site-nav) .head-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    justify-content: space-between;
+}
+header:has(.lab-site-nav) .mobile-button { display: none; }
+header .lab-site-nav, header .lab-site-nav.open {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px clamp(12px, 1.2vw, 20px);
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    max-height: none;
+    overflow: visible;
+}
+header .lab-site-nav a {
+    font-size: 12px;
+    padding: 6px 0;
+    white-space: nowrap;
+}
+header .lab-site-nav a[aria-current="page"] { color: var(--blue, #126bec); }
+@media (max-width: 1024px) {
+    header:has(.lab-site-nav) {
+        height: 60px;
+        min-height: 60px;
+        padding: 0;
+    }
+    header:has(.lab-site-nav) .head-inner {
+        width: calc(100% - 28px);
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+    }
+    header:has(.lab-site-nav) .brand { min-width: 0; flex-shrink: 1; }
+    header:has(.lab-site-nav) .brand small { overflow-wrap: anywhere; }
+    header:has(.lab-site-nav) .mobile-button {
+        display: block;
+        flex-shrink: 0;
+        font-size: 22px;
+        line-height: 1;
+        padding: 10px 12px;
+    }
+    header .lab-site-nav, header .lab-site-nav.open {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 24px 18px;
+        background: #fff;
+        box-shadow: 0 12px 24px rgba(16, 37, 65, .12);
+        max-height: calc(100vh - 60px);
+        max-height: calc(100dvh - 60px);
+        overflow-y: auto;
+    }
+    header .lab-site-nav:not(.open) { display: none; }
+    header .lab-site-nav.open { display: flex; }
+    header .lab-site-nav a {
+        font-size: 14px;
+        padding: 12px 5px;
+        border-bottom: 1px solid var(--line);
+    }
+    header .lab-site-nav a:last-child { border-bottom: none; }
+}
+/* LAB-NAVIGATION END */
