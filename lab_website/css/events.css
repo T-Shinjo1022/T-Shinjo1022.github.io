@@ -220,13 +220,21 @@
         min-height: 220px;
     }
 
+.events-life-media {
+    background: linear-gradient(135deg, #eef6ff, #f7fbff);
+    padding: 16px;
+    border-bottom: 1px solid #dce8f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .events-life-img {
     width: auto;
-    max-width: calc(100% - 28px);
+    max-width: 100%;
     height: auto;
     max-height: 340px;
     display: block;
-    margin: 16px auto 4px;
     border-radius: 16px;
     box-shadow: 0 6px 16px rgba(28, 74, 127, 0.08);
 }

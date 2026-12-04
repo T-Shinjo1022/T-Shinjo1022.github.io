@@ -3,6 +3,234 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="description" content="山口大学 長研究室のイベント一覧。季節の行事やスポーツ交流など、研究室の1年を紹介します。">
+        <title>イベント | 長研究室</title>
+        <!-- 共通CSS（Aさん管理・変更禁止） -->
+        <link rel="stylesheet" href="css/style.css">
+        <!-- イベントページ専用CSS（D担当） -->
+        <link rel="stylesheet" href="css/events.css">
+    </head>
+    <body>
+        <!-- ========== 共通ヘッダー（index.htmlと同じ構造） ========== -->
+        <header>
+            <div class="head-inner">
+                <a class="brand" href="index.html" aria-label="長研究室 ホームへ">
+                    <span class="brand-mark" aria-hidden="true"></span>
+                    <span>
+                        <strong>長研究室</strong>
+                        <small>OSA LABORATORY · YAMAGUCHI UNIVERSITY</small>
+                    </span>
+                </a>
+                <button class="mobile-button" id="menuButton" aria-expanded="false" aria-controls="navigation" aria-label="メニューを開く">☰</button>
+                <nav class="nav" id="navigation" aria-label="メインナビゲーション">
+                    <a href="index.html">HOME</a>
+                    <a href="lab.html">研究室紹介</a>
+                    <a href="members.html">メンバー</a>
+                    <a href="seminar.html">ゼミ紹介</a>
+                    <a href="events.html" class="nav-active" aria-current="page">イベント</a>
+                    <a href="access.html">アクセス</a>
+                    <a href="students.html" class="nav-cta">配属希望の方へ ↗</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <!-- ========== ページヒーロー ========== -->
+            <section class="events-hero">
+                <div class="container">
+                    <nav class="events-breadcrumb" aria-label="パンくずリスト">
+                        <a href="index.html">HOME</a>
+                        <span aria-hidden="true">/</span>
+                        <span>イベント</span>
+                    </nav>
+
+                    <span class="eyebrow"><i></i> EVENTS &amp; ACTIVITIES</span>
+
+                    <h1>研究の真剣さも、<br><span class="blue-span">日常の笑顔も。</span></h1>
+
+                    <p class="events-hero-lead">季節の行事やスポーツ交流など、長研究室の1年を紹介します。（行事はすべて自由参加です）</p>
+
+                    <!-- セクションへのページ内リンク -->
+                    <div class="events-jump-links" aria-label="ページ内メニュー">
+                        <a class="events-jump-pill" href="#campus-life">研究室行事</a>
+                        <a class="events-jump-pill" href="#archive">年間スケジュール</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== 01. 研究室行事 ========== -->
+            <section class="section events-section" id="campus-life">
+                <div class="container">
+                    <div class="section-head">
+                        <div class="micro">01 / LAB LIFE &amp; RECREATION</div>
+                        <h2>研究室<span class="blue-span">行事</span></h2>
+                        <p>研究だけでなく、メンバー同士のつながりを大切にするレクリエーションや季節の行事です。</p>
+                    </div>
+
+                    <div class="events-life-grid">
+                        <!-- 研究室行事1（山登り） -->
+                        <article class="events-life-card">
+                            <div class="events-life-media">
+                                <img class="events-life-img" src="images/events/hiking.jpg" alt="研究室の山登りの様子">
+                            </div>
+                            <div class="events-life-body">
+                                <span class="events-date">5月開催・自由参加</span>
+                                <h3>山登り</h3>
+                                <p>5月に実施する恒例のアウトドア行事です。みんなで山頂まで登りきったあと、頂上で食べたカップラーメンは格別でした。</p>
+                            </div>
+                        </article>
+
+                        <!-- 研究室行事2（バドミントン） -->
+                        <article class="events-life-card">
+                            <div class="events-media-placeholder events-media-square" role="img" aria-label="バドミントン交流の仮画像枠">
+                                <span>[要確認：バドミントンの写真]<br><small>公開許可確認後に掲載</small></span>
+                            </div>
+                            <div class="events-life-body">
+                                <span class="events-date">開催可能な週は毎週実施・自由参加</span>
+                                <h3>バドミントン</h3>
+                                <p>開催できる週は基本的に毎週行っているスポーツ交流です。研究の合間のリフレッシュとして、参加できるメンバーで気軽に汗を流しています。</p>
+                            </div>
+                        </article>
+
+                        <!-- 研究室行事3（ボウリング） -->
+                        <article class="events-life-card">
+                            <div class="events-life-media">
+                                <img class="events-life-img" src="images/events/bowling.jpg" alt="研究室のボウリング大会の様子">
+                            </div>
+                            <div class="events-life-body">
+                                <span class="events-date">11月開催・自由参加</span>
+                                <h3>ボウリング</h3>
+                                <p>11月に飲み物を懸けてチーム対戦を実施！白熱した試合の最後には、1・2位のチームに長先生からアイスをおごっていただきました。</p>
+                            </div>
+                        </article>
+
+                        <!-- 研究室行事4（年間行事） -->
+                        <article class="events-life-card">
+                            <div class="events-media-placeholder events-media-square" role="img" aria-label="年間行事の仮画像枠">
+                                <span>[要確認：新歓・忘年会・送別会の写真]<br><small>公開許可確認後に掲載</small></span>
+                            </div>
+                            <div class="events-life-body">
+                                <span class="events-date">5月・12月・3月開催・自由参加</span>
+                                <h3>新歓・忘年会・送別会</h3>
+                                <p>5月の新歓（ピザやマックを食べ、カードゲーム等で交流）、12月の忘年会、3月の送別会など節目の集まりを開催しています。</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== 02. 年間スケジュール ========== -->
+            <section class="section events-section events-section-alt" id="archive">
+                <div class="container">
+                    <div class="section-head">
+                        <div class="micro">02 / ANNUAL SCHEDULE</div>
+                        <h2>年間<span class="blue-span">スケジュール（一例）</span></h2>
+                        <p>昨年度の主な行事・発表の記録です。毎年固定されているわけではなく、その年のメンバーや学生の発案に合わせて「やりたいこと」を自由に企画・実施しています。（行事はすべて自由参加）</p>
+                    </div>
+
+                    <div class="events-archive-wrap">
+                        <div class="events-archive-year">
+                            <h3>昨年度の行事や発表会</h3>
+                            <ul class="events-archive-list">
+                                <li>
+                                    <span class="events-archive-month">通年（毎週）</span>
+                                    <span class="events-badge events-badge-life">行事</span>
+                                    <span>バドミントン（開催できる週は基本的に毎週実施・自由参加）</span>
+                                </li>
+                                <li>
+                                    <span class="events-archive-month">5月</span>
+                                    <span class="events-badge events-badge-life">行事</span>
+                                    <span>新入生歓迎会（ピザやマックを食べ、カードゲーム等で交流）</span>
+                                </li>
+                                <li>
+                                    <span class="events-archive-month">5月</span>
+                                    <span class="events-badge events-badge-life">行事</span>
+                                    <span>山登り（山頂でカップラーメンを満喫）</span>
+                                </li>
+                                <li>
+                                    <span class="events-archive-month">10月</span>
+                                    <span class="events-badge events-badge-academic">発表</span>
+                                    <span>研究室内の中間発表会</span>
+                                </li>
+                                <li>
+                                    <span class="events-archive-month">11月</span>
+                                    <span class="events-badge events-badge-life">行事</span>
+                                    <span>ボウリング大会（飲み物を懸けて対戦・1〜2位チームに長先生からアイスのご褒美♡）</span>
+                                </li>
+                                <li>
+                                    <span class="events-archive-month">12月</span>
+                                    <span class="events-badge events-badge-academic">発表</span>
+                                    <span>合同中間発表会</span>
+                                </li>
+                                <li>
+                                    <span class="events-archive-month">12月</span>
+                                    <span class="events-badge events-badge-life">行事</span>
+                                    <span>忘年会</span>
+                                </li>
+                                <li>
+                                    <span class="events-archive-month">3月</span>
+                                    <span class="events-badge events-badge-life">行事</span>
+                                    <span>送別会</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== 共通誘導帯（style.cssの.closingを再利用） ========== -->
+            <section class="closing">
+                <div class="container closing-grid">
+                    <div>
+                        <div class="micro closing-eyebrow">EXPLORE OSA LABORATORY</div>
+                        <h2>研究室の雰囲気や研究テーマをもっと知る。</h2>
+                        <p>ゼミの活動内容や、研究室への配属を希望する方向けの情報も公開しています。</p>
+                    </div>
+                    <div class="events-closing-actions">
+                        <a class="btn-ghost" href="seminar.html">ゼミ紹介へ ↗</a>
+                        <a class="btn-ghost" href="students.html">配属希望の方へ ↗</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ========== 共通フッター（index.htmlと同じ構造） ========== -->
+        <footer>
+            <div class="container foot">
+                <div>
+                    <strong>長研究室 OSA LABORATORY</strong>
+                    <p>山口大学 · 知能情報工学科</p>
+                </div>
+                <small>© 2026 Osa Laboratory. Events page prototype.</small>
+            </div>
+        </footer>
+
+        <!-- スマホ用ハンバーガーメニュー開閉 -->
+        <script>
+            const nav = document.getElementById('navigation');
+            const menu = document.getElementById('menuButton');
+            if (nav && menu) {
+                menu.addEventListener('click', () => {
+                    const open = nav.classList.toggle('open');
+                    menu.setAttribute('aria-expanded', String(open));
+                    menu.textContent = open ? '✕' : '☰';
+                });
+                nav.querySelectorAll('a').forEach((link) => {
+                    link.addEventListener('click', () => {
+                        nav.classList.remove('open');
+                        menu.setAttribute('aria-expanded', 'false');
+                        menu.textContent = '☰';
+                    });
+                });
+            }
+        </script>
+    </body>
+=======
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
         <meta name="description" content="山口大学 長研究室のイベント一覧。中間発表会から季節の行事・スポーツ交流まで、研究室の1年を紹介します。">
         <title>イベント | 長研究室</title>
         <!-- 共通CSS（Aさん管理・変更禁止） -->
