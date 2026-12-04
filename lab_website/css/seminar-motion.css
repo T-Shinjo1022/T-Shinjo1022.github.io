@@ -1,0 +1,363 @@
+/* Motion Seminar detail page styles */
+.motion-pc-break {
+    display: initial;
+}
+
+.motion-jump-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.motion-jump-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid #d2e3f8;
+    color: #21518b;
+    font-size: 13px;
+    font-weight: 700;
+    transition: background .18s, border-color .18s, transform .18s;
+}
+
+    .motion-jump-pill:hover {
+        background: #edf5ff;
+        border-color: var(--blue);
+        transform: translateY(-1px);
+    }
+
+.motion-section {
+    padding: 72px 0 84px;
+    scroll-margin-top: 84px;
+}
+
+.motion-section-alt {
+    background: #f5f9ff;
+}
+
+.motion-section .section-head {
+    margin-bottom: 32px;
+}
+
+    .motion-section .section-head h2 {
+        font-size: clamp(26px, 3vw, 38px);
+        line-height: 1.4;
+        letter-spacing: -.035em;
+        margin: 8px 0 10px;
+    }
+
+    .motion-section .section-head p {
+        font-size: 14px;
+        color: var(--sub);
+        margin: 0;
+    }
+
+.blue-span {
+    color: var(--blue);
+}
+
+/* 01. 概要・メンバー構成 */
+.motion-overview-grid {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.motion-lead-card,
+.motion-stats-card {
+    background: #fff;
+    border: 1px solid #dce8f7;
+    border-radius: 22px;
+    padding: 28px 30px;
+    box-shadow: 0 13px 30px #1c4a7f0b;
+}
+
+    .motion-lead-card h3 {
+        font-size: clamp(19px, 2vw, 23px);
+        margin: 0 0 14px;
+        line-height: 1.45;
+    }
+
+    .motion-lead-card p {
+        font-size: 14.5px;
+        line-height: 1.9;
+        color: #3a526e;
+        margin: 0 0 14px;
+    }
+
+        .motion-lead-card p:last-child {
+            margin-bottom: 0;
+        }
+
+.motion-stats-card {
+    background: linear-gradient(160deg, #f3f8ff, #ffffff);
+    display: flex;
+    flex-direction: column;
+}
+
+.motion-member-list {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+    .motion-member-list li {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 16px;
+        background: #fff;
+        border: 1px solid #dce8f7;
+        border-radius: 14px;
+        font-size: 14px;
+    }
+
+.motion-grade {
+    color: #36506e;
+    font-weight: 600;
+}
+
+.motion-member-list strong {
+    font-size: 16px;
+    color: var(--blue);
+}
+
+.motion-stats-note {
+    margin: auto 0 0;
+    font-size: 13px;
+    color: var(--sub);
+    line-height: 1.7;
+}
+
+/* 02. 研究テーマ・過去論文 */
+.motion-topic-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.motion-topic-card {
+    background: #fff;
+    border: 1px solid #dce8f7;
+    border-radius: 22px;
+    padding: 26px 28px;
+    box-shadow: 0 13px 30px #1c4a7f0b;
+}
+
+    .motion-topic-card h3 {
+        font-size: clamp(18px, 2vw, 22px);
+        margin: 12px 0 10px;
+        line-height: 1.45;
+    }
+
+    .motion-topic-card p {
+        font-size: 14px;
+        line-height: 1.85;
+        color: var(--sub);
+        margin: 0;
+    }
+
+.motion-thesis-box {
+    background: #fff;
+    border: 1px solid #dce8f7;
+    border-radius: 22px;
+    padding: 26px 30px;
+    box-shadow: 0 13px 30px #1c4a7f0b;
+}
+
+.motion-thesis-head h3 {
+    font-size: clamp(18px, 1.9vw, 21px);
+    margin: 6px 0 16px;
+}
+
+.motion-thesis-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+    .motion-thesis-list li {
+        position: relative;
+        padding: 14px 18px 14px 38px;
+        background: #f6faff;
+        border: 1px solid #e1ecf9;
+        border-radius: 14px;
+        font-size: 14.5px;
+        font-weight: 600;
+        line-height: 1.65;
+        color: #1f3652;
+    }
+
+        .motion-thesis-list li::before {
+            content: "";
+            position: absolute;
+            left: 18px;
+            top: 22px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--blue);
+        }
+
+/* 03. ゼミの進め方 */
+.motion-style-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.motion-style-card {
+    background: #fff;
+    border: 1px solid #dce8f7;
+    border-radius: 22px;
+    padding: 28px;
+    box-shadow: 0 13px 30px #1c4a7f0b;
+}
+
+.motion-step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    background: #edf5ff;
+    color: var(--blue);
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.motion-style-card h3 {
+    font-size: clamp(18px, 1.9vw, 21px);
+    margin: 0 0 10px;
+}
+
+.motion-style-card p {
+    font-size: 14px;
+    line-height: 1.85;
+    color: var(--sub);
+    margin: 0;
+}
+
+.motion-next-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* 体験デモ：四工程仮現運動 */
+.motion-demo-card {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 24px;
+    background: #fff;
+    border: 1px solid #dce8f7;
+    border-radius: 22px;
+    padding: 26px 28px;
+    box-shadow: 0 13px 30px #1c4a7f0b;
+    align-items: center;
+}
+
+.motion-demo-stage-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#apparentMotionCanvas {
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    border: 1px solid #cbd9ec;
+    display: block;
+}
+
+.motion-demo-caption {
+    font-size: 13px;
+    color: var(--sub);
+    margin: 0;
+    line-height: 1.6;
+}
+
+.motion-demo-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.motion-control-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.motion-demo-btn {
+    padding: 10px 16px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.motion-speed-label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 13px;
+    color: #36506e;
+}
+
+    .motion-speed-label strong {
+        color: var(--blue);
+    }
+
+    .motion-speed-label input[type="range"] {
+        width: 100%;
+        accent-color: var(--blue);
+        cursor: pointer;
+    }
+
+.motion-demo-hint {
+    background: #f4f8ff;
+    border: 1px solid #dce8f7;
+    border-radius: 14px;
+    padding: 14px 16px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #3a526e;
+}
+
+@media (max-width: 780px) {
+    .motion-pc-break {
+        display: none;
+    }
+
+    .motion-section {
+        padding: 48px 0 60px;
+    }
+
+    .motion-overview-grid,
+    .motion-topic-grid,
+    .motion-style-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .motion-lead-card,
+    .motion-stats-card,
+    .motion-topic-card,
+    .motion-thesis-box,
+    .motion-style-card {
+        padding: 22px 20px;
+    }
+}
