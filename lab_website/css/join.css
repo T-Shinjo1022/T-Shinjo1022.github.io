@@ -1,0 +1,138 @@
+/* 配属希望者向けページ専用。共通ヘッダー等は style.css に従う。 */
+.join-hero {
+    padding: 64px 0;
+    background: radial-gradient(ellipse at 90% 10%, #d8ecff, transparent 55%), #f1f7ff;
+}
+.join-hero h1 {
+    font-size: clamp(30px, 4.5vw, 54px);
+    line-height: 1.4;
+    margin: 14px 0;
+}
+.join-hero p, .join-lead {
+    color: var(--sub, #48617c);
+    line-height: 1.9;
+}
+.join-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+.join-section {
+    padding: 54px 0;
+    scroll-margin-top: 120px;
+}
+.join-section h2 {
+    font-size: clamp(24px, 3vw, 36px);
+    margin: 8px 0 18px;
+}
+.join-tint {
+    background: #f1f6fd;
+}
+.join-benefit-grid, .join-calendar {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.join-benefit, .join-month {
+    background: #fff;
+    border: 1px solid #dce8f7;
+    border-radius: 16px;
+    padding: 20px;
+    min-width: 0;
+}
+.join-benefit {
+    display: flex;
+    flex-direction: column;
+    background: #f7faff;
+}
+.join-benefit h3, .join-month h3 {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 10px 0 8px;
+}
+.join-benefit p, .join-month p {
+    color: var(--sub, #48617c);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0 0 12px;
+    overflow-wrap: anywhere;
+}
+.join-benefit a {
+    color: var(--blue, #126bec);
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: auto;
+}
+.join-number {
+    color: #2166b4;
+    font-weight: 750;
+    font-size: 22px;
+}
+.join-month {
+    border-top: 4px solid #4386d5;
+}
+.join-month-number {
+    color: #21518b;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+.join-month-number span {
+    font-size: 14px;
+    margin-left: 4px;
+}
+.join-phase-2 { border-top-color: #329887; }
+.join-phase-2 .join-month-number { color: #19796b; }
+.join-phase-3 { border-top-color: #c48b43; }
+.join-phase-3 .join-month-number { color: #98601c; }
+.join-phase-4 { border-top-color: #a1adbb; }
+.join-phase-4 .join-month-number { color: #657587; }
+.join-note {
+    font-size: 13px;
+    color: var(--sub, #48617c);
+    margin: 15px 0;
+}
+.join-table-wrap {
+    overflow-x: auto;
+    border: 1px solid #dce8f7;
+    border-radius: 12px;
+}
+.join-week {
+    width: 100%;
+    min-width: 620px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    text-align: center;
+}
+.join-week th, .join-week td {
+    border: 1px solid #dce8f7;
+    padding: 16px 8px;
+    overflow-wrap: anywhere;
+}
+.join-week thead th {
+    background: #e7f1ff;
+    color: #21518b;
+}
+.join-week tbody th {
+    background: #f5f9ff;
+}
+.join-week td {
+    height: 76px;
+    color: var(--sub, #48617c);
+    font-size: 13px;
+}
+@media (max-width: 1024px) {
+    .join-benefit-grid, .join-calendar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 780px) {
+    .join-hero { padding: 40px 0; }
+    .join-section { padding: 36px 0; }
+    .join-benefit, .join-month { padding: 15px; }
+    .join-benefit-grid, .join-calendar { gap: 10px; }
+}
+@media (max-width: 360px) {
+    .join-benefit-grid, .join-calendar { grid-template-columns: 1fr; }
+}
