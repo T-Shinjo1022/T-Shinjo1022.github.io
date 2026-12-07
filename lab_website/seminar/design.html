@@ -1,65 +1,315 @@
 <!DOCTYPE html>
 <html lang="ja">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>デザインゼミ | 長研究室</title>
-        <link rel="stylesheet" href="../css/style.css?v=mobile-experience-2">
-        <link rel="stylesheet" href="../css/seminar.css">
-    </head>
-    <body>
-        <header>
-            <div class="head-inner">
-                <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span><span><strong>長研究室</strong><small>OSA LABORATORY · YAMAGUCHI UNIVERSITY</small></span></a>
-                <button class="mobile-button" id="menuButton" type="button" aria-expanded="false" aria-controls="navigation" aria-label="メニューを開く">☰</button>
-                <nav class="nav lab-site-nav" id="navigation" aria-label="メインナビゲーション">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="長研究室 デザインゼミの紹介ページです。">
+    <title>デザインゼミ | 長研究室</title>
+
+    <link rel="stylesheet" href="../css/style.css?v=mobile-experience-2">
+    <link rel="stylesheet" href="../css/seminar.css">
+    <link rel="stylesheet" href="../css/design.css">
+</head>
+
+<body>
+    <!-- 共通ヘッダー -->
+    <header>
+        <div class="head-inner">
+            <a class="brand" href="../index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>
+                    <strong>長研究室</strong>
+                    <small>OSA LABORATORY · YAMAGUCHI UNIVERSITY</small>
+                </span>
+            </a>
+
+            <button
+                class="mobile-button"
+                id="menuButton"
+                type="button"
+                aria-expanded="false"
+                aria-controls="navigation"
+                aria-label="メニューを開く">
+                ☰
+            </button>
+
+            <nav class="nav lab-site-nav" id="navigation" aria-label="メインナビゲーション">
+                <a href="../index.html">ホーム</a>
+                <a href="../lab.html">研究室紹介</a>
+                <a href="../members.html">メンバー</a>
+                <a href="../seminar.html" class="nav-active" aria-current="page">ゼミ</a>
+                <a href="../events.html">イベント</a>
+                <a href="../career.html">進路</a>
+                <a href="../papers.html">論文</a>
+                <a href="../profile.html">教員紹介</a>
+                <a href="../join.html">配属希望の方へ</a>
+                <a href="../access.html">お問い合わせ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="seminar-page design-page">
+
+        <!-- 01：ヒーロー・キャッチコピー -->
+        <section class="seminar-hero design-hero">
+            <div class="container seminar-hero-inner">
+                <nav class="seminar-breadcrumb" aria-label="パンくずリスト">
                     <a href="../index.html">ホーム</a>
-                    <a href="../lab.html">研究室紹介</a>
-                    <a href="../members.html">メンバー</a>
-                    <a href="../seminar.html" class="nav-active" aria-current="page">ゼミ</a>
-                    <a href="../events.html">イベント</a>
-                    <a href="../career.html">進路</a>
-                    <a href="../papers.html">論文</a>
-                    <a href="../profile.html">教員紹介</a>
-                    <a href="../join.html">配属希望の方へ</a>
-                    <a href="../access.html">お問い合わせ</a>
+                    <span aria-hidden="true">/</span>
+                    <a href="../seminar.html">ゼミ</a>
+                    <span aria-hidden="true">/</span>
+                    <span aria-current="page">デザインゼミ</span>
+                </nav>
+
+                <div class="micro">DESIGN SEMINAR</div>
+
+                <h1>デザインゼミ</h1>
+
+                <p class="design-catchcopy">
+                    その見え方には、理由がある。
+                </p>
+
+                <p class="design-hero-description">
+                    デザインゼミの内容や活動について紹介します。
+                    <span class="design-confirmation">[要確認：ゼミの特徴を説明する文章]</span>
+                </p>
+
+                <nav class="design-section-nav" aria-label="ページ内メニュー">
+                    <a href="#design-overview">概要</a>
+                    <a href="#design-themes">目的とテーマ</a>
+                    <a href="#design-activities">活動の進め方</a>
+                    <a href="#design-examples">具体例</a>
+                    <a href="#design-gallery">写真・動画</a>
+                    <a href="#design-links">関連リンク</a>
                 </nav>
             </div>
-        </header>
-        <main class="seminar-page">
-            <section class="seminar-hero">
-                <div class="container seminar-hero-inner">
-                    <nav class="seminar-breadcrumb" aria-label="パンくずリスト"><a href="../index.html">ホーム</a> / <a href="../seminar.html">ゼミ</a> / <span aria-current="page">デザインゼミ</span></nav>
-                    <div class="micro">ゼミ紹介</div>
-                    <h1>デザインゼミ</h1>
-                    <p>色や形など、デザインと人の感じ方に関わる分野です。</p>
-                </div>
-            </section>
-            <section class="container seminar-detail-section">
+        </section>
+
+        <!-- 02：ゼミの概要 -->
+        <section
+            class="container design-section design-overview"
+            id="design-overview">
+
+            <div class="design-section-heading">
+                <span class="micro">01 / OVERVIEW</span>
                 <h2>ゼミの概要</h2>
-                <p>[要確認：ゼミ固有の内容を記載]</p>
-                <h2>目的とテーマ</h2>
-                <p>[要確認]</p>
-                <h2>活動の進め方</h2>
-                <p>[要確認]</p>
-                <h2>具体例</h2>
-                <p>[要確認]</p>
-                <h2>写真・動画</h2>
-                <div class="seminar-detail-media">掲載許可済みの活動素材を追加 [要確認]</div>
-                <h2>関連リンク</h2>
-                <div class="seminar-detail-actions">
-                    <a class="btn-ghost" href="../seminar.html">← ゼミ一覧</a>
-                    <a class="btn-ghost" href="../lab.html">研究室紹介 →</a>
-                    <a class="btn-ghost" href="../papers.html">論文 →</a>
-                </div>
-            </section>
-        </main>
-        <footer>
-            <div class="container foot">
-                <div><strong>長研究室　OSA LABORATORY</strong><p>山口大学 · 知能情報工学科</p></div>
-                <small>© 2026 Osa Laboratory.</small>
+                <p>デザインゼミで学ぶ内容について紹介します。</p>
             </div>
-        </footer>
-        <script src="../js/common.js" defer></script>
-    </body>
+
+            <div class="design-overview-content">
+                <div class="design-overview-main">
+                    <h3>デザインについて考える</h3>
+                    <p>
+                        [要確認：デザインゼミで実際に扱っている内容や、
+                        学ぶことができる分野について記載してください。]
+                    </p>
+                </div>
+
+                <div class="design-overview-note">
+                    <span class="design-note-label">ABOUT</span>
+                    <p>
+                        正式なゼミの目的や特徴を確認したうえで、
+                        初めて研究室を訪れる人にも分かりやすい説明を掲載します。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03：目的とテーマ -->
+        <section
+            class="design-section design-themes"
+            id="design-themes">
+
+            <div class="container">
+                <div class="design-section-heading">
+                    <span class="micro">02 / THEMES</span>
+                    <h2>目的とテーマ</h2>
+                    <p>ゼミで取り組んでいるテーマを紹介します。</p>
+                </div>
+
+                <div class="design-theme-content">
+                    <div class="design-theme-intro">
+                        <h3>どのようなことを研究するのか</h3>
+                        <p>
+                            [要確認：ゼミの目的と、実際に取り組んでいる
+                            研究・学習テーマを記載してください。]
+                        </p>
+                    </div>
+
+                    <div class="design-theme-list">
+                        <article class="design-theme-card">
+                            <span class="design-card-number">01</span>
+                            <h3>テーマ 1</h3>
+                            <p>[要確認：実際のテーマとその説明]</p>
+                        </article>
+
+                        <article class="design-theme-card">
+                            <span class="design-card-number">02</span>
+                            <h3>テーマ 2</h3>
+                            <p>[要確認：実際のテーマとその説明]</p>
+                        </article>
+
+                        <article class="design-theme-card">
+                            <span class="design-card-number">03</span>
+                            <h3>テーマ 3</h3>
+                            <p>[要確認：実際のテーマとその説明]</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04：活動の進め方 -->
+        <section
+            class="container design-section design-activities"
+            id="design-activities">
+
+            <div class="design-section-heading">
+                <span class="micro">03 / ACTIVITIES</span>
+                <h2>活動の進め方</h2>
+                <p>ゼミでの活動や学習の進め方を紹介します。</p>
+            </div>
+
+            <div class="design-activities-content">
+                <p class="design-activities-lead">
+                    [要確認：実際のゼミ活動の流れを説明してください。]
+                </p>
+
+                <div class="design-activity-list">
+                    <article class="design-activity-item">
+                        <span class="design-activity-number">01</span>
+                        <div>
+                            <h3>活動内容 1</h3>
+                            <p>[要確認：発表・調査・実験など、確認できた活動内容]</p>
+                        </div>
+                    </article>
+
+                    <article class="design-activity-item">
+                        <span class="design-activity-number">02</span>
+                        <div>
+                            <h3>活動内容 2</h3>
+                            <p>[要確認：活動の具体的な内容]</p>
+                        </div>
+                    </article>
+
+                    <article class="design-activity-item">
+                        <span class="design-activity-number">03</span>
+                        <div>
+                            <h3>活動内容 3</h3>
+                            <p>[要確認：活動の具体的な内容]</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05：具体例 -->
+        <section
+            class="design-section design-examples"
+            id="design-examples">
+
+            <div class="container">
+                <div class="design-section-heading">
+                    <span class="micro">04 / EXAMPLES</span>
+                    <h2>具体例</h2>
+                    <p>実際に取り組んだ内容や研究例を紹介します。</p>
+                </div>
+
+                <div class="design-example-grid">
+                    <article class="design-example-card">
+                        <div class="design-example-visual">
+                            <span>EXAMPLE 01</span>
+                        </div>
+                        <div class="design-example-body">
+                            <h3>具体例 1</h3>
+                            <p>
+                                [要確認：実際に取り上げた研究例・制作物・
+                                活動内容などを記載してください。]
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="design-example-card">
+                        <div class="design-example-visual">
+                            <span>EXAMPLE 02</span>
+                        </div>
+                        <div class="design-example-body">
+                            <h3>具体例 2</h3>
+                            <p>
+                                [要確認：実際に取り上げた研究例・制作物・
+                                活動内容などを記載してください。]
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06：写真・動画 -->
+        <section
+            class="container design-section design-gallery"
+            id="design-gallery">
+
+            <div class="design-section-heading">
+                <span class="micro">05 / GALLERY</span>
+                <h2>写真・動画</h2>
+                <p>デザインゼミの活動風景や関連資料を紹介します。</p>
+            </div>
+
+            <div class="design-gallery-placeholder">
+                <span class="design-gallery-icon" aria-hidden="true">＋</span>
+                <h3>活動写真・動画</h3>
+                <p>
+                    [要確認：掲載許可を得た写真・動画を追加してください。]
+                </p>
+                <small>
+                    画像の保存先：images/seminar/design/
+                </small>
+            </div>
+        </section>
+
+        <!-- 07：関連リンク -->
+        <section
+            class="design-section design-links"
+            id="design-links">
+
+            <div class="container">
+                <div class="design-section-heading">
+                    <span class="micro">06 / RELATED LINKS</span>
+                    <h2>関連リンク</h2>
+                    <p>長研究室について、さらに詳しく知りたい方はこちら。</p>
+                </div>
+
+                <div class="seminar-detail-actions design-link-actions">
+                    <a class="btn-ghost" href="../seminar.html">
+                        ← ゼミ一覧
+                    </a>
+                    <a class="btn-ghost" href="../lab.html">
+                        研究室紹介 →
+                    </a>
+                    <a class="btn-ghost" href="../members.html">
+                        メンバー →
+                    </a>
+                    <a class="btn-ghost" href="../papers.html">
+                        論文・研究業績 →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 共通フッター -->
+    <footer>
+        <div class="container foot">
+            <div>
+                <strong>長研究室　OSA LABORATORY</strong>
+                <p>山口大学 · 知能情報工学科</p>
+            </div>
+            <small>© 2026 Osa Laboratory.</small>
+        </div>
+    </footer>
+
+    <script src="../js/common.js" defer></script>
+</body>
 </html>
