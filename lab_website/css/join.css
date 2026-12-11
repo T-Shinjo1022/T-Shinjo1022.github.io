@@ -136,3 +136,57 @@
 @media (max-width: 360px) {
     .join-benefit-grid, .join-calendar { grid-template-columns: 1fr; }
 }
+
+/* B4年間カレンダー：ゼミと卒業研究を区別する */
+.join-research-guide {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 22px 0;
+}
+.join-research-guide article {
+    padding: 20px;
+    border: 1px solid #dce8f7;
+    border-radius: 16px;
+    background: #fff;
+}
+.join-research-guide h3 {
+    margin: 0 0 8px;
+    font-size: 19px;
+}
+.join-research-guide p {
+    margin: 0;
+    color: var(--sub, #48617c);
+    line-height: 1.9;
+}
+.join-calendar-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    font-size: 13px;
+    color: var(--sub, #48617c);
+}
+.join-calendar-key span::before {
+    content: "";
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    margin-right: 7px;
+    background: #347bc8;
+}
+.join-calendar-key span:last-child::before {
+    background: #218c76;
+}
+.join-month h3 {
+    color: #21518b;
+}
+.join-month .join-research-item {
+    border-left: 3px solid #218c76;
+    padding-left: 10px;
+    margin: 12px 0 0;
+    color: #176e60;
+}
+@media (max-width: 780px) {
+    .join-research-guide { grid-template-columns: 1fr; }
+}
