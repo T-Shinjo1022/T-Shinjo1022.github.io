@@ -95,3 +95,62 @@
         padding-block: 32px;
     }
 }
+
+/* 情報学部での担当授業 */
+
+.profile-lecture-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 24px;
+}
+
+.profile-lecture-card {
+    padding: 24px;
+    background: #f1f6ff;
+    border: 1px solid #dce8f7;
+    border-radius: 16px;
+}
+
+.profile-lecture-year {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--blue, #126bec);
+    line-height: 1.3;
+    margin-bottom: 16px;
+}
+
+.profile-lecture-year span {
+    font-size: 16px;
+    margin-left: 6px;
+}
+
+.profile-lecture-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.profile-lecture-list li {
+    padding: 14px 0;
+    font-size: 16px;
+    font-weight: 650;
+    border-bottom: 1px solid #dce8f7;
+}
+
+.profile-lecture-list li:last-child {
+    border-bottom: none;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 780px) {
+    .profile-lecture-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .profile-lecture-card {
+        padding: 20px;
+    }
+}
