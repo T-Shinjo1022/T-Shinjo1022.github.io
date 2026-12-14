@@ -350,6 +350,17 @@ try {
         active(withBtn, true);
         active(withoutBtn, false);
         active(matchBtn, true);
+        
+    // 青とオレンジの直方体を同じ9mの距離に移動する
+    const sameDistanceBtn = document.getElementById('sameDistance');
+    
+    sameDistanceBtn.addEventListener('click', () => {
+        control.near.value = 9;
+        control.far.value = 9;
+
+        render();
+    });
+
         matchBtn.textContent = '表示高さをそろえる ✓';
         render();
     });
