@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="description" content="山口大学 長研究室の論文・学位論文一覧。過去11年間の博士論文・修士論文・卒業論文のタイトルを紹介します。">
+        <title>論文 | 長研究室</title>
+        <!-- 共通CSS（Aさん管理・変更禁止） -->
+        <link rel="stylesheet" href="css/style.css?v=mobile-experience-2">
+        <!-- 論文ページ専用CSS -->
+        <link rel="stylesheet" href="css/papers.css">
+    </head>
+    <body>
+        <!-- ========== 共通ヘッダー（index.htmlと同じ構造） ========== -->
+        <header>
+            <div class="head-inner">
+                <a class="brand" href="index.html" aria-label="長研究室 ホームへ">
+                    <span class="brand-mark" aria-hidden="true"></span>
+                    <span>
+                        <strong>長研究室</strong>
+                        <small>OSA LABORATORY · YAMAGUCHI UNIVERSITY</small>
+                    </span>
+                </a>
+                <button class="mobile-button" id="menuButton" aria-expanded="false" aria-controls="navigation" aria-label="メニューを開く">☰</button>
+                <nav class="nav lab-site-nav" id="navigation" aria-label="メインナビゲーション">
+                    <a href="index.html">ホーム</a>
+                    <a href="lab.html">研究室紹介</a>
+                    <a href="members.html">メンバー</a>
+                    <a href="seminar.html">ゼミ</a>
+                    <a href="events.html">イベント</a>
+                    <a href="career.html">進路</a>
+                    <a href="papers.html" class="nav-active" aria-current="page">論文</a>
+                    <a href="profile.html">教員紹介</a>
+                    <a href="join.html">配属希望の方へ</a>
+                    <a href="access.html">お問い合わせ</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <!-- ========== ページヒーロー ========== -->
+            <section class="papers-hero">
+                <div class="container">
+                    <nav class="papers-breadcrumb" aria-label="パンくずリスト">
+                        <a href="index.html">HOME</a>
+                        <span aria-hidden="true">/</span>
+                        <span>論文</span>
+                    </nav>
+
+                    <span class="eyebrow"><i></i> PUBLICATIONS &amp; THESES</span>
+
+                    <h1>視覚科学と感性工学の<br><span class="blue-span">研究成果・学位論文。</span></h1>
+
+                    <p class="papers-hero-lead">長研究室で取り組んできた過去11年間（平成27年度〜令和7年度）の博士論文・修士論文・卒業論文のタイトル一覧です。キーワード検索や学位区分ごとの絞り込みができます。</p>
+
+                    <div class="papers-stats-grid" aria-label="学位論文の集計">
+                        <div class="papers-stat-card">
+                            <div class="papers-stat-label">掲載合計</div>
+                            <div class="papers-stat-value">82<span>件</span></div>
+                        </div>
+                        <div class="papers-stat-card">
+                            <div class="papers-stat-label">博士論文</div>
+                            <div class="papers-stat-value">3<span>件</span></div>
+                        </div>
+                        <div class="papers-stat-card">
+                            <div class="papers-stat-label">修士論文</div>
+                            <div class="papers-stat-value">38<span>件</span></div>
+                        </div>
+                        <div class="papers-stat-card">
+                            <div class="papers-stat-label">卒業論文</div>
+                            <div class="papers-stat-value">41<span>件</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== 01. 学位論文一覧 ========== -->
+            <section class="section papers-section" id="theses">
+                <div class="container">
+                    <div class="section-head">
+                        <div class="micro">01 / DEGREE THESES (2015–2025)</div>
+                        <h2>学位<span class="blue-span">論文タイトル</span></h2>
+                        <p>年度ごとの博士論文・修士論文・卒業論文の一覧です。興味のある研究テーマやキーワードから検索できます。</p>
+                    </div>
+
+                    <!-- 絞り込み・検索コントロール -->
+                    <div class="papers-controls" role="region" aria-label="論文の絞り込みと検索">
+                        <div class="papers-filter-group" role="group" aria-label="学位区分で絞り込み">
+                            <button class="papers-filter-btn is-active" type="button" data-filter="all">すべて</button>
+                            <button class="papers-filter-btn" type="button" data-filter="doctor">博士論文</button>
+                            <button class="papers-filter-btn" type="button" data-filter="master">修士論文</button>
+                            <button class="papers-filter-btn" type="button" data-filter="bachelor">卒業論文</button>
+                        </div>
+                        <div class="papers-search-wrap">
+                            <input class="papers-search-input" id="paperSearchInput" type="search" placeholder="キーワード検索（例：VR、錯視、路面、脳波、桧皮）" aria-label="論文タイトルをキーワードで検索">
+                        </div>
+                    </div>
+
+                    <p class="papers-result-count" id="paperResultCount" aria-live="polite">全 82 件を表示中</p>
+
+                    <div class="papers-empty-state" id="paperEmptyState">
+                        条件に一致する論文タイトルが見つかりませんでした。別のキーワードや区分でお試しください。
+                    </div>
+
+                    <div class="papers-year-list" id="paperYearList">
+                        <!-- 令和7年度 -->
+                        <article class="papers-year-card">
+                            <div class="papers-year-head">
+                                <h3>令和7年度 <span class="papers-year-sub">2025年度</span></h3>
+                            </div>
+                            <div class="papers-degree-group" data-degree="doctor">
+                                <span class="papers-degree-label papers-badge-doctor">博士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>視覚のインパルス応答特性に基づくデジタルフィルタ―画像鮮鋭化と移動物体の見え方予測への応用―</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="master">
+                                <span class="papers-degree-label papers-badge-master">修士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>走行速度抑制効果を引き起こす路面標示における速度過大視の要因の推定と効率化</li>
+                                    <li>伝統的な桧皮葺デザインを用いたアートパネルにおける額縁の幅と色の選好分析</li>
+                                    <li>物理空間とVR空間の大きさ知覚差を低減するHMD向けリアルタイムレンダリング手法</li>
+                                    <li>イベントカメラを用いた物体の光軸方向振動検出</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="bachelor">
+                                <span class="papers-degree-label papers-badge-bachelor">卒業論文</span>
+                                <ul class="papers-title-list">
+                                    <li>動画像における接近物体の距離知覚を補正する画像変換手法の検討</li>
+                                    <li>周辺刺激との空間的相互作用が矢羽根図形の知覚角度に及ぼす効果</li>
+                                    <li>ニューモーフィズムUIにおける操作ボタンの外観特性と感性評価の関連性</li>
+                                    <li>自転車通行帯における矢羽根型路面標示の色彩・形状がドライバーの挙動に与える影響</li>
+                                    <li>視覚的ノイズ環境における四工程仮現運動を用いた誘導サインの視認性向上効果</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- 令和6年度 -->
+                        <article class="papers-year-card">
+                            <div class="papers-year-head">
+                                <h3>令和6年度 <span class="papers-year-sub">2024年度</span></h3>
+                            </div>
+                            <div class="papers-degree-group" data-degree="master">
+                                <span class="papers-degree-label papers-badge-master">修士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>視覚印象を再現する画像生成手法－三点透視図法で描画された風景を対象として－</li>
+                                    <li>車両速度過大視を引き起こす効果的な路面標示</li>
+                                    <li>ノイズを付加した多義図形における知覚交代時間の変動</li>
+                                    <li>質感認知を向上させる衣服画像呈示方法～頭部運動を伴う運動視差と照明移動が与える効果～</li>
+                                    <li>ガボールパッチを用いた簡易的な視力改善アプリケーションの提案</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="bachelor">
+                                <span class="papers-degree-label papers-badge-bachelor">卒業論文</span>
+                                <ul class="papers-title-list">
+                                    <li>幾何学的平面図形の種類・色の違いが大きさ知覚に与える影響</li>
+                                    <li>VR空間内で操作するカメラにおいて人の視覚印象を再現する画像生成技術の提案</li>
+                                    <li>視覚的特性の異なる補色残像における残像持続時間の違い</li>
+                                    <li>画像の立体感を向上させるノイズの種類比較</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- 令和5年度 -->
+                        <article class="papers-year-card">
+                            <div class="papers-year-head">
+                                <h3>令和5年度 <span class="papers-year-sub">2023年度</span></h3>
+                            </div>
+                            <div class="papers-degree-group" data-degree="master">
+                                <span class="papers-degree-label papers-badge-master">修士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>ヒトの視覚特性を再現したパノラマ画像の生成手法</li>
+                                    <li>ロウソク火炎振動における火炎上部の境界条件の影響</li>
+                                    <li>ノイズ付加による風景画像の奥行き感向上の要因</li>
+                                    <li>脳波の同期現象と認知能力の関係性 -α波とβ波に着目した解析手法の評価-</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="bachelor">
+                                <span class="papers-degree-label papers-badge-bachelor">卒業論文</span>
+                                <ul class="papers-title-list">
+                                    <li>縦断勾配における車両速度過大視を引き起こす路面表示の最適な塗装距離</li>
+                                    <li>運動視差を用いた衣服動画像における質感認知の頭部運動依存性</li>
+                                    <li>桧皮パネルのアスペクト比に対する選好</li>
+                                    <li>実空間における大きさ知覚に近づけたVR空間でのリアルタイム画像生成手法</li>
+                                    <li>ノイズバイアスを持つ動画像における輝度調整に伴うノイズの低減手法</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- 令和4年度 -->
+                        <article class="papers-year-card">
+                            <div class="papers-year-head">
+                                <h3>令和4年度 <span class="papers-year-sub">2022年度</span></h3>
+                            </div>
+                            <div class="papers-degree-group" data-degree="master">
+                                <span class="papers-degree-label papers-badge-master">修士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>空間周波数解析を用いた動画像中物体の光軸方向振動検出</li>
+                                    <li>ひわだパネルにおける空間周波数スペクトルの傾き変化による印象研究</li>
+                                    <li>FitzHugh-Nagumo方程式を用いたモーションシャープニング現象のシミュレーション</li>
+                                    <li>多義図形に付加したノイズによる知覚交代時間の変動</li>
+                                    <li>大きさ知覚特性を用いた仮想現実の視覚印象を実空間に近づける研究</li>
+                                    <li>複数のカメラに対応した講演収録支援システムの提案</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="bachelor">
+                                <span class="papers-degree-label papers-badge-bachelor">卒業論文</span>
+                                <ul class="papers-title-list">
+                                    <li>三点透視図法的に写る建物を対象とした視覚印象を表現する画像生成手法</li>
+                                    <li>車両速度過大視を引き起こす路面標示の効果ードライビングシミュレータを用いた検証ー</li>
+                                    <li>脳波の同期現象を解析する手法の提案ー同期度のゆらぎと認知能力の関係性ー</li>
+                                    <li>運動視差を利用した衣服画像提示方法の検討</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- 令和3年度 -->
+                        <article class="papers-year-card">
+                            <div class="papers-year-head">
+                                <h3>令和3年度 <span class="papers-year-sub">2021年度</span></h3>
+                            </div>
+                            <div class="papers-degree-group" data-degree="master">
+                                <span class="papers-degree-label papers-badge-master">修士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>視覚のインパルス応答に基づいた移動物体の見えの予測手法</li>
+                                    <li>認知活動における確率的神経機序―脳波の同期現象を用いた解析手法の提案と評価―</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="bachelor">
+                                <span class="papers-degree-label papers-badge-bachelor">卒業論文</span>
+                                <ul class="papers-title-list">
+                                    <li>２点透視図法的な風景を対象とした空間の視覚印象を表現する画像生成手法の有効性</li>
+                                    <li>適切なストレス負荷に考慮した桧皮パネルの生理心理的影響に関する研究～素材比較による検討～</li>
+                                    <li>手振れを含む動画像の空間位相情報を用いたポール状構造物の振動計測</li>
+                                    <li>明滅感を抑えたノイズ照明による視覚コントラスト感度の向上</li>
+                                    <li>黒い衣服の質感認知を向上させる撮影環境の検討―照明移動を利用した陰影の時間変化による効果―</li>
+                                    <li>α波の同期現象が認知機能と関係性を示す脳内部位間の組み合わせ</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- 令和2年度 -->
+                        <article class="papers-year-card">
+                            <div class="papers-year-head">
+                                <h3>令和2年度 <span class="papers-year-sub">2020年度</span></h3>
+                            </div>
+                            <div class="papers-degree-group" data-degree="master">
+                                <span class="papers-degree-label papers-badge-master">修士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>実空間における視覚印象を再現するための実写画像の加工手法</li>
+                                    <li>画像投影を応用した動的な刺激が写真の立体感に与える影響</li>
+                                    <li>ユーザの動きに連動した運動視差呈示による視覚的触感認知に関わる所要因の検討－eコマースサイトにおける衣服画像呈示のために－</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="bachelor">
+                                <span class="papers-degree-label papers-badge-bachelor">卒業論文</span>
+                                <ul class="papers-title-list">
+                                    <li>明滅ノイズがコントラスト感度へ及ぼす影響</li>
+                                    <li>平面図形間に生じる緊張感と色相の関係</li>
+                                    <li>複数配色の操作による印象決定規則についての検討－ストライプ柄に着目して－</li>
+                                    <li>車両速度過大視を引き起こす路面標示の塗装距離</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- 令和元年度 -->
+                        <article class="papers-year-card">
+                            <div class="papers-year-head">
+                                <h3>令和元年度 <span class="papers-year-sub">2019年度</span></h3>
+                            </div>
+                            <div class="papers-degree-group" data-degree="doctor">
+                                <span class="papers-degree-label papers-badge-doctor">博士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>遮光レンズ装用による視機能への影響の研究</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="master">
+                                <span class="papers-degree-label papers-badge-master">修士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>有色平面図形に対する大きさ知覚の性差―色の三属性及び形態への依存性―</li>
+                                    <li>ノイズを伴う証明による視覚コントラスト感度の向上</li>
+                                    <li>回転錯視と運動錯視を組み合わせた図形による車両速度過大視への効果</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="bachelor">
+                                <span class="papers-degree-label papers-badge-bachelor">卒業論文</span>
+                                <ul class="papers-title-list">
+                                    <li>ディスプレイ表示におけるモーションシャープニング現象のコントラスト向上効果</li>
+                                    <li>脳波の同期現象と認知能力との関係性―認知活動における確率的神経機序の存在―</li>
+                                    <li>動画像の濃淡変化に基づく建物の微細な振動を計測する手法に関する基礎的研究</li>
+                                    <li>動画像の位相を用いた建物の微細振動を検出する技術の基礎研究</li>
+                                    <li>面積及び素材比較による桧皮パネルの生理心理的影響に関する研究―伝統技術を用いた新規商品開発に向けて―</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- 平成30年度 -->
+                        <article class="papers-year-card">
+                            <div class="papers-year-head">
+                                <h3>平成30年度 <span class="papers-year-sub">2018年度</span></h3>
+                            </div>
+                            <div class="papers-degree-group" data-degree="master">
+                                <span class="papers-degree-label papers-badge-master">修士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>FitzHugh-Nagumo方程式を用いた視覚モデルによる確率共鳴現象のシミュレーション</li>
+                                    <li>健常者へのスヌーズレンの応用に関する研究-リラックス効果と活気度の上昇を両立する空間の構成要素ならびに活動プログラム-</li>
+                                    <li>一点透視図法において知覚印象を表現するための奥行き知覚特性に関する研究</li>
+                                    <li>知覚交替の確率的神経機序における速度パラメータの推定-α波の同期現象からのアプローチ-</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="bachelor">
+                                <span class="papers-degree-label papers-badge-bachelor">卒業論文</span>
+                                <ul class="papers-title-list">
+                                    <li>補色残像の見えの違いと持続時間の関係性</li>
+                                    <li>講演者の左右注視割合と注視時間を考慮した講演収録支援システムの提案～TEDの講演動画を参考にした集団注視モデル～</li>
+                                    <li>多義図形の知覚交替計測における連続呈示法と断続呈示法の互換性の解明～切替りインターバルによる時間分布から～</li>
+                                    <li>奥行き手がかりが異なる画像におけるノイズ付加が奥行き感に与える影響</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- 平成29年度 -->
+                        <article class="papers-year-card">
+                            <div class="papers-year-head">
+                                <h3>平成29年度 <span class="papers-year-sub">2017年度</span></h3>
+                            </div>
+                            <div class="papers-degree-group" data-degree="master">
+                                <span class="papers-degree-label papers-badge-master">修士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>固視微動に基づくノイズ付加による風景画像の奥行き感向上</li>
+                                    <li>FitzHugh-Nagumo方程式を用いた視覚モデルの時空間振動画像に対する周波数特性</li>
+                                    <li>頭部運動を伴う視差による衣服画像における質感認知への効果</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="bachelor">
+                                <span class="papers-degree-label papers-badge-bachelor">卒業論文</span>
+                                <ul class="papers-title-list">
+                                    <li>平面図形の大きさ知覚における色形依存性の男女差</li>
+                                    <li>ノイズ刺激による視覚コントラスト感度の向上</li>
+                                    <li>認識対象の運動による視認性操作が可能なノイズパターンの検討</li>
+                                    <li>回転錯視と運動錯視を組み合わせた図形による車両速度過大視への効果</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- 平成28年度 -->
+                        <article class="papers-year-card">
+                            <div class="papers-year-head">
+                                <h3>平成28年度 <span class="papers-year-sub">2016年度</span></h3>
+                            </div>
+                            <div class="papers-degree-group" data-degree="master">
+                                <span class="papers-degree-label papers-badge-master">修士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>視覚ノイズ刺激によるコントラスト感度への影響</li>
+                                    <li>遮光レンズ装用による視覚機能への影響の検討</li>
+                                    <li>テンポの異なる警告音聴取が反応時間に与える影響―擬似的運転状況下において―</li>
+                                    <li>重回帰分析によるデッサン作品の定量評価モデル</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="bachelor">
+                                <span class="papers-degree-label papers-badge-bachelor">卒業論文</span>
+                                <ul class="papers-title-list">
+                                    <li>道路走行画像における運動錯視図形による速度知覚への効果</li>
+                                    <li>健常者へのスヌーズレンの応用に関する研究 ―簡単な設備による効果の検討―</li>
+                                    <li>視覚印象を表現するための周辺視野における大きさ知覚に関する研究</li>
+                                    <li>多義的図形の知覚交替と脳波の位相引き込みとの関連性</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- 平成27年度 -->
+                        <article class="papers-year-card">
+                            <div class="papers-year-head">
+                                <h3>平成27年度 <span class="papers-year-sub">2015年度</span></h3>
+                            </div>
+                            <div class="papers-degree-group" data-degree="doctor">
+                                <span class="papers-degree-label papers-badge-doctor">博士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>色記憶における色と印象の変化に関する研究</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="master">
+                                <span class="papers-degree-label papers-badge-master">修士論文</span>
+                                <ul class="papers-title-list">
+                                    <li>道路画像錯視における錯視量の角度依存性とノイズの効果</li>
+                                    <li>明度勾配図形に対する明るさ知覚の確率的遷移と疲労との関連性</li>
+                                    <li>4諧調の無彩色を用いた図形による車両速度知覚への作用</li>
+                                    <li>見えの大きさと消失点を考慮した空間描写手法に関する研究</li>
+                                </ul>
+                            </div>
+                            <div class="papers-degree-group" data-degree="bachelor">
+                                <span class="papers-degree-label papers-badge-bachelor">卒業論文</span>
+                                <ul class="papers-title-list">
+                                    <li>絵画画像観察時における高空間周波数制限が固視微動へ与える影響</li>
+                                    <li>FitzHugh-Nagumo方程式を用いた視覚の鮮鋭化現象のモデル化</li>
+                                    <li>運動視差を伴う衣服画像の触感認知</li>
+                                </ul>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== 02. 学術論文・学会発表データベース ========== -->
+            <section class="section papers-section papers-section-alt" id="external-publications">
+                <div class="container">
+                    <div class="papers-external-box">
+                        <div>
+                            <div class="micro">02 / ACADEMIC PUBLICATIONS</div>
+                            <h3>学術論文・国際会議・学会発表について</h3>
+                            <p>学術雑誌論文（Journal）、国際会議プロシーディングス、国内学会での口頭発表および受賞歴などの最新業績は、教員紹介ページおよび外部研究者データベースに掲載しています。</p>
+                        </div>
+                        <div class="papers-external-actions">
+                            <a class="papers-external-btn" href="profile.html">教員紹介ページを見る ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== 共通誘導帯（style.cssの.closingを再利用） ========== -->
+            <section class="closing">
+                <div class="container closing-grid">
+                    <div>
+                        <div class="micro closing-eyebrow">EXPLORE OSA LABORATORY</div>
+                        <h2>研究テーマやゼミの活動内容をもっと知る。</h2>
+                        <p>論文テーマに関連する各ゼミの詳細や、研究室への配属を希望する方向けの情報も公開しています。</p>
+                    </div>
+                    <div class="papers-closing-actions">
+                        <a class="btn-ghost" href="seminar.html">ゼミ一覧へ ↗</a>
+                        <a class="btn-ghost" href="join.html">配属希望の方へ ↗</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ========== 共通フッター（index.htmlと同じ構造） ========== -->
+        <footer>
+            <div class="container foot">
+                <div>
+                    <strong>長研究室 OSA LABORATORY</strong>
+                    <p>山口大学 · 知能情報工学科</p>
+                </div>
+                <small>© 2026 Osa Laboratory. Publications &amp; Theses.</small>
+            </div>
+        </footer>
+
+        <!-- スマホ用ハンバーガーメニュー開閉 & 論文絞り込み検索 -->
+        <script>
+            const nav = document.getElementById('navigation');
+            const menu = document.getElementById('menuButton');
+            if (nav && menu) {
+                menu.addEventListener('click', () => {
+                    const open = nav.classList.toggle('open');
+                    menu.setAttribute('aria-expanded', String(open));
+                    menu.textContent = open ? '✕' : '☰';
+                });
+                nav.querySelectorAll('a').forEach((link) => {
+                    link.addEventListener('click', () => {
+                        nav.classList.remove('open');
+                        menu.setAttribute('aria-expanded', 'false');
+                        menu.textContent = '☰';
+                    });
+                });
+            }
+
+            const filterButtons = document.querySelectorAll('.papers-filter-btn');
+            const searchInput = document.getElementById('paperSearchInput');
+            const yearCards = document.querySelectorAll('.papers-year-card');
+            const resultCount = document.getElementById('paperResultCount');
+            const emptyState = document.getElementById('paperEmptyState');
+            let currentDegree = 'all';
+
+            function applyPaperFilter() {
+                const keyword = (searchInput ? searchInput.value : '').trim().toLowerCase();
+                let visibleTotal = 0;
+
+                yearCards.forEach((card) => {
+                    let cardVisibleCount = 0;
+                    const groups = card.querySelectorAll('.papers-degree-group');
+
+                    groups.forEach((group) => {
+                        const degree = group.getAttribute('data-degree');
+                        const degreeMatch = currentDegree === 'all' || currentDegree === degree;
+                        let groupVisibleCount = 0;
+
+                        group.querySelectorAll('.papers-title-list li').forEach((item) => {
+                            const text = item.textContent.toLowerCase();
+                            const textMatch = !keyword || text.includes(keyword);
+                            const isVisible = degreeMatch && textMatch;
+                            item.classList.toggle('is-hidden', !isVisible);
+                            if (isVisible) {
+                                groupVisibleCount += 1;
+                                cardVisibleCount += 1;
+                                visibleTotal += 1;
+                            }
+                        });
+
+                        group.classList.toggle('is-hidden', groupVisibleCount === 0);
+                    });
+
+                    card.classList.toggle('is-hidden', cardVisibleCount === 0);
+                });
+
+                if (resultCount) {
+                    resultCount.textContent = `${visibleTotal} 件を表示中`;
+                }
+                if (emptyState) {
+                    emptyState.classList.toggle('is-visible', visibleTotal === 0);
+                }
+            }
+
+            filterButtons.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    filterButtons.forEach((b) => b.classList.remove('is-active'));
+                    btn.classList.add('is-active');
+                    currentDegree = btn.getAttribute('data-filter') || 'all';
+                    applyPaperFilter();
+                });
+            });
+
+            if (searchInput) {
+                searchInput.addEventListener('input', applyPaperFilter);
+            }
+        </script>
+    </body>
+</html>
