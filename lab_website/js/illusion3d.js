@@ -319,6 +319,16 @@ try {
         active(withoutBtn, true);
         render();
     });
+    // 青とオレンジの直方体を同じ9mの距離に移動する
+    const sameDistanceBtn = document.getElementById('sameDistance');
+
+    sameDistanceBtn.addEventListener('click', () => {
+        control.near.value = 9;
+        control.far.value = 9;
+    
+        render();
+    });
+
     const matchBtn = document.getElementById('toggleMatch');
     matchBtn.addEventListener('click', () => {
         match = !match;
