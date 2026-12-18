@@ -1144,3 +1144,81 @@ header .lab-site-nav a[aria-current="page"] { color: var(--blue, #126bec); }
     header .lab-site-nav a:last-child { border-bottom: none; }
 }
 /* LAB-NAVIGATION END */
+
+/* PAGE-LOCATION START */
+/* ページの現在地：既存のスマホメニューの開閉は変更しない。 */
+header .lab-site-nav a.nav-active,
+header .lab-site-nav a[aria-current="page"],
+header .lab-site-nav a[aria-current="location"],
+header .lab-site-nav a[aria-current="true"] {
+    background: #126bec;
+    color: #fff;
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-weight: 800;
+}
+.lab-page-location {
+    background: #16365c;
+    color: #fff;
+    border-bottom: 1px solid #254c78;
+}
+.lab-page-location-inner {
+    min-height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-block: 12px;
+}
+.lab-page-location-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.4;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.lab-page-location-title svg {
+    flex: 0 0 26px;
+    width: 26px;
+    height: 26px;
+}
+.lab-page-location-crumbs {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: #d2e3f6;
+    font-size: 13px;
+}
+.lab-page-location-crumbs a:hover {
+    text-decoration: underline;
+}
+/* 新しい表示帯がある場合のみ、既存のパンくずの重複表示を防ぐ。 */
+body:has(.lab-page-location) main nav[aria-label="パンくずリスト"] {
+    display: none;
+}
+@media (max-width: 1024px) {
+    header .lab-site-nav a.nav-active,
+    header .lab-site-nav a[aria-current="page"],
+    header .lab-site-nav a[aria-current="location"],
+    header .lab-site-nav a[aria-current="true"] {
+        padding: 12px 10px;
+    }
+}
+@media (max-width: 780px) {
+    .lab-page-location-inner {
+        min-height: 56px;
+        padding-block: 10px;
+    }
+    .lab-page-location-title { font-size: 20px; }
+    .lab-page-location-title svg {
+        flex-basis: 23px;
+        width: 23px;
+        height: 23px;
+    }
+    .lab-page-location-crumbs { display: none; }
+}
+/* PAGE-LOCATION END */
