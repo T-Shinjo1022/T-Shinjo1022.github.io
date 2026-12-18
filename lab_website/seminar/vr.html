@@ -3,20 +3,25 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>VRゼミ | 長研究室</title>
-        <link rel="stylesheet" href="../css/style.css?v=mobile-experience-2">
+        <meta name="description" content="山口大学 長研究室 VRゼミ。実空間・ディスプレイ・VR空間における大きさ知覚と自然な映像表現について研究しています。">
+        <title>VRゼミ | ゼミ紹介 | 長研究室</title>
+        <link rel="stylesheet" href="../css/style.css?v=page-location-4">
         <link rel="stylesheet" href="../css/seminar.css">
+        <link rel="stylesheet" href="../css/seminar-vr.css">
     </head>
     <body>
         <header>
             <div class="head-inner">
-                <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span><span><strong>長研究室</strong><small>OSA LABORATORY · YAMAGUCHI UNIVERSITY</small></span></a>
+                <a class="brand" href="../index.html" aria-label="長研究室 ホームへ">
+                    <span class="brand-mark" aria-hidden="true"></span>
+                    <span><strong>長研究室</strong><small>OSA LABORATORY · YAMAGUCHI UNIVERSITY</small></span>
+                </a>
                 <button class="mobile-button" id="menuButton" type="button" aria-expanded="false" aria-controls="navigation" aria-label="メニューを開く">☰</button>
                 <nav class="nav lab-site-nav" id="navigation" aria-label="メインナビゲーション">
                     <a href="../index.html">ホーム</a>
                     <a href="../lab.html">研究室紹介</a>
                     <a href="../members.html">メンバー</a>
-                    <a href="../seminar.html" class="nav-active" aria-current="page">ゼミ</a>
+                    <a href="../seminar.html" class="nav-active" aria-current="location">ゼミ</a>
                     <a href="../events.html">イベント</a>
                     <a href="../career.html">進路</a>
                     <a href="../papers.html">論文</a>
@@ -26,31 +31,158 @@
                 </nav>
             </div>
         </header>
-        <main class="seminar-page">
-            <section class="seminar-hero">
+        <!-- PAGE-LOCATION START -->
+        <div class="lab-page-location">
+            <div class="container lab-page-location-inner">
+                <div class="lab-page-location-title">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="6" width="20" height="12" rx="4"/><circle cx="7" cy="12" r="2"/><circle cx="17" cy="12" r="2"/><path d="M9 12h6"/></svg>
+                    <span>VRゼミ</span>
+                </div>
+                <nav class="lab-page-location-crumbs" aria-label="現在のページ">
+                    <a href="../index.html">ホーム</a><span aria-hidden="true">/</span>
+                    <a href="../seminar.html">ゼミ</a><span aria-hidden="true">/</span>
+                    <span aria-current="page">VRゼミ</span>
+                </nav>
+            </div>
+        </div>
+        <!-- PAGE-LOCATION END -->
+        <main class="seminar-page vr-page">
+            <section class="seminar-hero" aria-labelledby="vr-title">
                 <div class="container seminar-hero-inner">
-                    <nav class="seminar-breadcrumb" aria-label="パンくずリスト"><a href="../index.html">ホーム</a> / <a href="../seminar.html">ゼミ</a> / <span aria-current="page">VRゼミ</span></nav>
-                    <div class="micro">ゼミ紹介</div>
-                    <h1>VRゼミ</h1>
-                    <p>仮想空間を通じて、見える世界について考える分野です。</p>
+                    <span class="eyebrow"><i></i> 01 / VR SEMINAR</span>
+                    <h1 id="vr-title">現実と仮想の間にある、<br class="seminar-mobile-break"><em>「見え方」</em>の違いを探る。</h1>
+                    <p>実空間・ディスプレイ・VR空間における大きさ知覚を対象に、<br class="vr-pc-break">シーンに合った自然な見え方や、VRを活用した新しい研究に取り組んでいます。</p>
+                    <nav class="vr-jump-links" aria-label="ページ内メニュー">
+                        <a href="#overview">ゼミ概要・構成</a>
+                        <a href="#themes">研究テーマ例</a>
+                        <a href="#demo">錯視体験</a>
+                        <a href="#style">研究の進め方</a>
+                    </nav>
                 </div>
             </section>
-            <section class="container seminar-detail-section">
-                <h2>ゼミの概要</h2>
-                <p>[要確認：ゼミ固有の内容を記載]</p>
-                <h2>目的とテーマ</h2>
-                <p>[要確認]</p>
-                <h2>活動の進め方</h2>
-                <p>[要確認]</p>
-                <h2>具体例</h2>
-                <p>[要確認]</p>
-                <h2>写真・動画</h2>
-                <div class="seminar-detail-media">掲載許可済みの活動素材を追加 [要確認]</div>
-                <h2>関連リンク</h2>
-                <div class="seminar-detail-actions">
-                    <a class="btn-ghost" href="../seminar.html">← ゼミ一覧</a>
-                    <a class="btn-ghost" href="../lab.html">研究室紹介 →</a>
-                    <a class="btn-ghost" href="../papers.html">論文 →</a>
+            <!-- 01. ゼミ概要・メンバー構成 -->
+            <section class="section vr-section" id="overview">
+                <div class="container">
+                    <div class="section-head">
+                        <div class="micro">01 / OVERVIEW &amp; MEMBERS</div>
+                        <h2>ゼミの<span class="blue-span">概要・メンバー構成</span></h2>
+                        <p>人が世界をどのように見ているのかを考え、その知見を映像表現やVR技術へつなげます。</p>
+                    </div>
+                    <div class="vr-overview-grid">
+                        <article class="vr-card vr-lead-card">
+                            <h3>人の視覚特性を映像技術へ</h3>
+                            <p>実際の風景を目で見たときと、写真やディスプレイで同じ風景を見たときでは、物体の大きさや奥行きの感じ方が異なることがあります。VR空間でも、現実と同じ寸法で物体を配置したからといって、必ずしも同じ大きさに感じられるとは限りません。</p>
+                            <p>VRゼミでは、<strong>実空間・ディスプレイ・VR空間での大きさ知覚</strong>を調べ、シーンに応じた自然な大きさの見え方を実現する方法を研究しています。また、VRを用いたさまざまな研究にも取り組んでいます。</p>
+                        </article>
+                        <aside class="vr-card vr-stats-card" aria-label="メンバー構成">
+                            <div class="micro">2026年度 メンバー構成</div>
+                            <div class="vr-total"><strong>7</strong> 名</div>
+                            <ul class="vr-member-list">
+                                <li><span>D2（博士2年）</span><strong>1名</strong></li>
+                                <li><span>M2（修士2年）</span><strong>4名</strong></li>
+                                <li><span>M1（修士1年）</span><strong>1名</strong></li>
+                                <li><span>B4（学部4年）</span><strong>1名</strong></li>
+                            </ul>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+            <!-- 02. 研究テーマ -->
+            <section class="section vr-section vr-section-alt" id="themes">
+                <div class="container">
+                    <div class="section-head">
+                        <div class="micro">02 / RESEARCH TOPICS &amp; ARCHIVE</div>
+                        <h2>研究テーマ・<span class="blue-span">過去の卒論・修論例</span></h2>
+                        <p>大きさ知覚の仕組みを理解する研究から、映像や仮想空間への応用まで。</p>
+                    </div>
+                    <div class="vr-topic-grid">
+                        <article class="vr-card">
+                            <span class="seminar-topic">視覚知覚</span>
+                            <h3>実空間と映像の大きさ知覚</h3>
+                            <p>実際の空間とディスプレイやVR空間において、物体の大きさがどのように感じられるかを調べます。距離や周囲の環境などが大きさの見え方に与える影響を考えます。</p>
+                        </article>
+                        <article class="vr-card">
+                            <span class="seminar-topic">画像・映像処理</span>
+                            <h3>自然な大きさの見え方を実現する映像表現</h3>
+                            <p>シーンに合わせて画像内の物体の大きさや映像の呈示方法を工夫し、実空間での視覚印象に近づける手法を研究します。</p>
+                        </article>
+                        <article class="vr-card">
+                            <span class="seminar-topic">仮想現実</span>
+                            <h3>VR空間における自然な視覚体験</h3>
+                            <p>VR空間で感じる物体の大きさや空間の印象に着目し、現実に近い自然な見え方を実現する方法を考えます。</p>
+                        </article>
+                        <article class="vr-card">
+                            <span class="seminar-topic">VRの活用</span>
+                            <h3>VRを用いた研究</h3>
+                            <p>仮想空間では物体の配置や視点などを柔軟に設定できます。VRの特徴を活かした研究や、視覚知覚を調べる方法を検討します。</p>
+                        </article>
+                    </div>
+                    <div class="vr-card vr-thesis-box">
+                        <div class="micro">PAST THESIS TITLES</div>
+                        <h3>研究室の過去の卒業論文・修士論文タイトル（関連研究の抜粋）</h3>
+                        <ul class="vr-thesis-list">
+                            <li>物理空間とVR空間の大きさ知覚差を低減するHMD向けリアルタイムレンダリング手法</li>
+                            <li>VR空間内で操作するカメラにおいて人の視覚印象を再現する画像生成技術の提案</li>
+                            <li>実空間における大きさ知覚に近づけたVR空間でのリアルタイム画像生成手法</li>
+                            <li>実空間における視覚印象を再現するための実写画像の加工手法</li>
+                        </ul>
+                        <a class="btn-ghost" href="../papers.html">論文一覧を見る →</a>
+                    </div>
+                </div>
+            </section>
+            <!-- 体験：HOMEの既存デモへのリンク -->
+            <section class="section vr-section" id="demo">
+                <div class="container">
+                    <div class="section-head">
+                        <div class="micro">EXPERIENCE / SIZE PERCEPTION</div>
+                        <h2>大きさの見え方を<span class="blue-span">体験してみる</span></h2>
+                    </div>
+                    <div class="vr-card vr-demo-card">
+                        <figure class="vr-demo-figure">
+                            <svg viewBox="0 0 480 280" role="img" aria-labelledby="vr-figure-title" xmlns="http://www.w3.org/2000/svg">
+                                <title id="vr-figure-title">廊下の異なる奥行きにある同じ画面上の高さの二つの長方形</title>
+                                <rect width="480" height="280" fill="#eaf1f7"/>
+                                <path d="M0 280L190 155H290L480 280Z" fill="#bdcbd8"/>
+                                <rect x="190" y="72" width="100" height="83" fill="#a6bacb"/>
+                                <g stroke="#8ea5b9" fill="none"><path d="M0 0L190 72M480 0L290 72M0 280L190 155M480 280L290 155M120 280L218 155M360 280L262 155M135 191H345M73 232H407"/></g>
+                                <rect x="100" y="128" width="31" height="90" rx="1" fill="#2179f9" stroke="#0b397d"/>
+                                <rect x="301" y="79" width="31" height="90" rx="1" fill="#ff9039" stroke="#96410b"/>
+                                <g stroke="#16365c" stroke-width="1.5" fill="none"><path d="M94 128h-7v90h7M338 79h7v90h-7"/></g>
+                            </svg>
+                            <figcaption>奥行きの手がかりによる大きさ知覚の違い（模式図）</figcaption>
+                        </figure>
+                        <div>
+                            <h3>画面上で同じ高さでも、同じ大きさに見える？</h3>
+                            <p>人は網膜に映る像の大きさだけでなく、奥行きなどの情報も使って物体の大きさを知覚します。距離が変わっても大きさをある程度一定に感じる性質を「大きさの恒常性」といいます。</p>
+                            <p>ホームページの体験では、背景や距離を変えて、見え方の違いを自分で確かめられます。</p>
+                            <a class="btn-primary" href="../index.html#experience">大きさの錯視を体験する →</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- 03. 研究の進め方：一般的な流れ -->
+            <section class="section vr-section vr-section-alt" id="style">
+                <div class="container">
+                    <div class="section-head">
+                        <div class="micro">03 / RESEARCH PROCESS</div>
+                        <h2>研究の<span class="blue-span">進め方</span></h2>
+                        <p>視覚知覚と映像技術を結びつける研究の流れの一例です。</p>
+                    </div>
+                    <div class="vr-style-grid">
+                        <article class="vr-card"><span class="vr-step-num">01</span><h3>見え方の疑問を考える</h3><p>実空間と映像の印象の違いなど、身近な疑問から研究課題を考えます。</p></article>
+                        <article class="vr-card"><span class="vr-step-num">02</span><h3>実験・実装</h3><p>画像やVR空間を用意し、見え方を調べる実験や映像表現の実装を行います。</p></article>
+                        <article class="vr-card"><span class="vr-step-num">03</span><h3>結果の分析・改善</h3><p>得られた結果を分析し、自然な見え方を実現する方法を検討します。</p></article>
+                    </div>
+                </div>
+            </section>
+            <section class="seminar-next">
+                <div class="container seminar-next-inner">
+                    <div><div class="micro">BACK TO SEMINAR LIST</div><h2>他のゼミも見てみる。</h2><p>長研究室のほかの研究分野も紹介しています。</p></div>
+                    <div class="vr-next-actions">
+                        <a class="btn-ghost" href="../seminar.html">← ゼミ一覧へ戻る</a>
+                        <a class="btn-ghost" href="../lab.html">研究室紹介 →</a>
+                        <a class="btn-ghost" href="../papers.html">論文 →</a>
+                    </div>
                 </div>
             </section>
         </main>
