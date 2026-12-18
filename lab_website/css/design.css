@@ -1,0 +1,535 @@
+/* =========================================
+   DESIGN SEMINAR
+   デザインゼミ専用スタイル
+   共通CSS・ゼミ共通CSSには変更を加えない
+========================================= */
+
+/* ページ全体 */
+.design-page {
+    overflow: hidden;
+}
+
+.design-page section[id] {
+    scroll-margin-top: 90px;
+}
+
+.design-confirmation {
+    display: inline;
+    color: #71839a;
+    font-size: .9em;
+}
+
+/* =========================================
+   01. HERO
+========================================= */
+
+.design-hero {
+    background:
+        radial-gradient(
+            ellipse at 85% 20%,
+            #d8ecff,
+            transparent 48%
+        ),
+        linear-gradient(
+            160deg,
+            #f5faff,
+            #eef5ff 60%,
+            #fdfefe
+        );
+}
+
+.design-hero .seminar-hero-inner {
+    padding-bottom: 48px;
+}
+
+.design-hero h1 {
+    margin-bottom: 12px;
+}
+
+.design-catchcopy {
+    margin: 0 0 16px;
+    color: #145bbd;
+    font-size: clamp(22px, 3vw, 34px);
+    font-weight: 850;
+    letter-spacing: .04em;
+    line-height: 1.6;
+}
+
+.design-hero-description {
+    max-width: 650px;
+    line-height: 2;
+}
+
+.design-section-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 28px;
+}
+
+.design-section-nav a {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 15px;
+    border: 1px solid #cbdcf0;
+    border-radius: 999px;
+    background: #ffffffc9;
+    color: #315b8b;
+    font-size: 12px;
+    font-weight: 750;
+    transition:
+        background .2s,
+        border-color .2s,
+        color .2s;
+}
+
+.design-section-nav a:hover {
+    border-color: #126bec;
+    background: #fff;
+    color: #126bec;
+}
+
+/* =========================================
+   共通セクション
+========================================= */
+
+.design-section {
+    padding-block: 68px;
+}
+
+.design-section-heading {
+    margin-bottom: 30px;
+}
+
+.design-section-heading h2 {
+    margin: 8px 0 10px;
+    color: var(--ink);
+    font-size: clamp(25px, 3vw, 36px);
+    letter-spacing: -.035em;
+    line-height: 1.4;
+}
+
+.design-section-heading > p {
+    margin: 0;
+    color: var(--sub);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   02. OVERVIEW
+========================================= */
+
+.design-overview {
+    padding-top: 64px;
+}
+
+.design-overview-content {
+    display: grid;
+    grid-template-columns: 1.4fr .8fr;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.design-overview-main {
+    padding: 30px;
+    border: 1px solid #dce8f7;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 12px 30px #1c4a7f0b;
+}
+
+.design-overview-main h3 {
+    margin: 0 0 14px;
+    color: #173c68;
+    font-size: 21px;
+}
+
+.design-overview-main p {
+    margin: 0;
+    color: var(--sub);
+    font-size: 14px;
+    line-height: 2;
+}
+
+.design-overview-note {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 28px;
+    border-radius: 20px;
+    background: #edf5ff;
+}
+
+.design-note-label {
+    margin-bottom: 12px;
+    color: #2166b5;
+    font-size: 11px;
+    font-weight: 850;
+    letter-spacing: .15em;
+}
+
+.design-overview-note p {
+    margin: 0;
+    color: #45617f;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* =========================================
+   03. THEMES
+========================================= */
+
+.design-themes {
+    background: #f7faff;
+}
+
+.design-theme-intro {
+    max-width: 760px;
+    margin-bottom: 25px;
+}
+
+.design-theme-intro h3 {
+    margin: 0 0 10px;
+    color: #173c68;
+    font-size: 20px;
+}
+
+.design-theme-intro p {
+    margin: 0;
+    color: var(--sub);
+    font-size: 14px;
+    line-height: 2;
+}
+
+.design-theme-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.design-theme-card {
+    min-height: 190px;
+    padding: 24px;
+    border: 1px solid #dce8f7;
+    border-radius: 18px;
+    background: #fff;
+    transition:
+        transform .2s,
+        box-shadow .2s;
+}
+
+.design-theme-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px #1c4a7f12;
+}
+
+.design-card-number {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #3984d8;
+    font-size: 12px;
+    font-weight: 850;
+    letter-spacing: .12em;
+}
+
+.design-theme-card h3 {
+    margin: 0 0 10px;
+    color: #173c68;
+    font-size: 18px;
+}
+
+.design-theme-card p {
+    margin: 0;
+    color: var(--sub);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   04. ACTIVITIES
+========================================= */
+
+.design-activities-content {
+    max-width: 850px;
+}
+
+.design-activities-lead {
+    margin: 0 0 24px;
+    color: var(--sub);
+    font-size: 14px;
+    line-height: 2;
+}
+
+.design-activity-list {
+    display: grid;
+    gap: 14px;
+}
+
+.design-activity-item {
+    display: grid;
+    grid-template-columns: 58px 1fr;
+    gap: 18px;
+    align-items: start;
+    padding: 22px 24px;
+    border: 1px solid #dce8f7;
+    border-radius: 16px;
+    background: #fff;
+}
+
+.design-activity-number {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    place-items: center;
+    border-radius: 14px;
+    background: #edf5ff;
+    color: #2166b5;
+    font-size: 13px;
+    font-weight: 850;
+}
+
+.design-activity-item h3 {
+    margin: 2px 0 7px;
+    color: #173c68;
+    font-size: 17px;
+}
+
+.design-activity-item p {
+    margin: 0;
+    color: var(--sub);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   05. EXAMPLES
+========================================= */
+
+.design-examples {
+    background: #f7faff;
+}
+
+.design-example-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.design-example-card {
+    overflow: hidden;
+    border: 1px solid #dce8f7;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 12px 30px #1c4a7f0b;
+}
+
+.design-example-visual {
+    display: grid;
+    min-height: 190px;
+    place-items: center;
+    background:
+        radial-gradient(
+            circle at 70% 25%,
+            #d7eaff,
+            transparent 42%
+        ),
+        linear-gradient(
+            135deg,
+            #e8f2ff,
+            #f5f9ff
+        );
+}
+
+.design-example-visual span {
+    padding: 9px 15px;
+    border: 1px solid #cbdcf0;
+    border-radius: 999px;
+    background: #ffffffd9;
+    color: #315b8b;
+    font-size: 11px;
+    font-weight: 850;
+    letter-spacing: .12em;
+}
+
+.design-example-body {
+    padding: 24px;
+}
+
+.design-example-body h3 {
+    margin: 0 0 10px;
+    color: #173c68;
+    font-size: 19px;
+}
+
+.design-example-body p {
+    margin: 0;
+    color: var(--sub);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   06. GALLERY
+========================================= */
+
+.design-gallery-placeholder {
+    display: flex;
+    min-height: 250px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 20px;
+    border: 1px dashed #b9cce3;
+    border-radius: 20px;
+    background: #f7faff;
+    text-align: center;
+}
+
+.design-gallery-icon {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    place-items: center;
+    margin-bottom: 15px;
+    border-radius: 14px;
+    background: #e5f0ff;
+    color: #2166b5;
+    font-size: 27px;
+    font-weight: 400;
+}
+
+.design-gallery-placeholder h3 {
+    margin: 0 0 9px;
+    color: #173c68;
+    font-size: 18px;
+}
+
+.design-gallery-placeholder p {
+    margin: 0 0 12px;
+    color: var(--sub);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.design-gallery-placeholder small {
+    color: #71839a;
+    font-size: 11px;
+}
+
+/* =========================================
+   07. RELATED LINKS
+========================================= */
+
+.design-links {
+    background: #f1f7ff;
+}
+
+.design-link-actions {
+    gap: 12px;
+}
+
+.design-link-actions .btn-ghost {
+    min-width: 150px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 780px) {
+    .design-page section[id] {
+        scroll-margin-top: 72px;
+    }
+
+    .design-hero .seminar-hero-inner {
+        padding-bottom: 38px;
+    }
+
+    .design-section-nav {
+        gap: 8px;
+    }
+
+    .design-section-nav a {
+        padding: 7px 11px;
+        font-size: 11px;
+    }
+
+    .design-section {
+        padding-block: 48px;
+    }
+
+    .design-overview-content {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .design-overview-main,
+    .design-overview-note {
+        padding: 22px;
+    }
+
+    .design-theme-list {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .design-theme-card {
+        min-height: auto;
+        padding: 21px;
+    }
+
+    .design-activity-item {
+        grid-template-columns: 44px 1fr;
+        gap: 13px;
+        padding: 18px;
+    }
+
+    .design-activity-number {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+    }
+
+    .design-example-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .design-example-visual {
+        min-height: 155px;
+    }
+
+    .design-example-body {
+        padding: 20px;
+    }
+
+    .design-gallery-placeholder {
+        min-height: 220px;
+        padding: 28px 16px;
+    }
+
+    .design-link-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .design-link-actions .btn-ghost {
+        width: 100%;
+    }
+}
+
+/* 小型スマートフォン */
+@media (max-width: 420px) {
+    .design-catchcopy {
+        font-size: 22px;
+    }
+
+    .design-section-heading h2 {
+        font-size: 25px;
+    }
+
+    .design-activity-item {
+        grid-template-columns: 1fr;
+    }
+}

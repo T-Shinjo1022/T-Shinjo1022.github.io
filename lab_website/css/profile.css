@@ -1,0 +1,156 @@
+/* 教員紹介専用 */
+.profile-hero {
+    background: linear-gradient(135deg, #f5faff, #e5f0ff);
+    padding: 48px 0;
+}
+.profile-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr minmax(0, 270px);
+    gap: 36px;
+    align-items: center;
+}
+.profile-hero h1 {
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.4;
+    margin: 12px 0;
+}
+.profile-hero h2 {
+    font-size: 28px;
+    color: var(--blue);
+    margin: 12px 0;
+}
+.profile-hero p, .profile-card p, .profile-message p {
+    color: var(--sub);
+}
+.profile-photo, .profile-media {
+    display: grid;
+    place-items: center;
+    background: #dce8f5;
+    color: #48617c;
+    border-radius: 16px;
+    aspect-ratio: 3 / 4;
+    text-align: center;
+}
+.profile-section {
+    padding-block: 46px;
+}
+.profile-section h2 {
+    font-size: 27px;
+    margin: 8px 0 22px;
+}
+.profile-details {
+    margin: 0;
+    border-top: 1px solid var(--line);
+}
+.profile-details > div {
+    display: grid;
+    grid-template-columns: minmax(90px, 23%) 1fr;
+    gap: 16px;
+    padding: 15px 10px;
+    border-bottom: 1px solid var(--line);
+}
+.profile-details dt {
+    font-weight: 750;
+    color: var(--sub);
+}
+.profile-details dd {
+    margin: 0;
+}
+.profile-tint {
+    background: var(--pale);
+}
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+.profile-card, .profile-message {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 22px;
+}
+.profile-media {
+    aspect-ratio: 16 / 9;
+}
+.profile-message {
+    background: var(--pale);
+    border-left: 4px solid var(--blue);
+    margin-bottom: 30px;
+}
+.profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+@media (max-width: 780px) {
+    .profile-hero-grid, .profile-grid {
+        grid-template-columns: 1fr;
+    }
+    .profile-photo {
+        width: min(100%, 240px);
+    }
+    .profile-section {
+        padding-block: 32px;
+    }
+}
+
+/* 情報学部での担当授業 */
+
+.profile-lecture-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 24px;
+}
+
+.profile-lecture-card {
+    padding: 24px;
+    background: #f1f6ff;
+    border: 1px solid #dce8f7;
+    border-radius: 16px;
+}
+
+.profile-lecture-year {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--blue, #126bec);
+    line-height: 1.3;
+    margin-bottom: 16px;
+}
+
+.profile-lecture-year span {
+    font-size: 16px;
+    margin-left: 6px;
+}
+
+.profile-lecture-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.profile-lecture-list li {
+    padding: 14px 0;
+    font-size: 16px;
+    font-weight: 650;
+    border-bottom: 1px solid #dce8f7;
+}
+
+.profile-lecture-list li:last-child {
+    border-bottom: none;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 780px) {
+    .profile-lecture-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .profile-lecture-card {
+        padding: 20px;
+    }
+}
