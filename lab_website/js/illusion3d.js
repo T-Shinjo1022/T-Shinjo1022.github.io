@@ -108,7 +108,7 @@ try {
 
     // 人物画像を読み込み、画像本来の縦横比を保つ。
     const personTexture = await new THREE.TextureLoader().loadAsync(
-        new URL('../images/home/objects/person.webp', import.meta.url).href
+        new URL('../images/home/person.webp', import.meta.url).href
     );
     personTexture.colorSpace = THREE.SRGBColorSpace;
     const personAspect = personTexture.image.width / personTexture.image.height;
