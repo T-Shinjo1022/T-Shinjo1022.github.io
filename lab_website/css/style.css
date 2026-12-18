@@ -1061,3 +1061,119 @@ footer {
     main .events-card { padding: 20px 21px; }
 }
 /* COMPACT-LAYOUT END */
+
+/* LAB-NAVIGATION START */
+/* すべての画面幅で9項目を直接表示する。文字サイズは縮小しない。 */
+header:has(.lab-site-nav) {
+    height: auto;
+    min-height: 60px;
+    padding: 10px 0;
+}
+header:has(.lab-site-nav) .head-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    justify-content: space-between;
+}
+header:has(.lab-site-nav) .mobile-button { display: none; }
+header .lab-site-nav,
+header .lab-site-nav.open {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px clamp(12px, 1.2vw, 20px);
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    max-height: none;
+    overflow: visible;
+}
+header .lab-site-nav a {
+    font-size: 12px;
+    padding: 6px 0;
+    white-space: nowrap;
+}
+header .lab-site-nav a[aria-current="page"] { color: var(--blue, #126bec); }
+@media (max-width: 1050px) {
+    header:has(.lab-site-nav) .head-inner { justify-content: flex-start; }
+    header .lab-site-nav { width: 100%; }
+}
+@media (max-width: 780px) {
+    header .lab-site-nav a { font-size: 13px; padding: 7px 0; }
+    header .lab-site-nav { gap: 2px 14px; }
+    header:has(.lab-site-nav) .head-inner { width: calc(100% - 28px); }
+}
+/* LAB-NAVIGATION END */
+
+/* PAGE-LOCATION START */
+/* 共通メニューの現在地とページ名の帯 */
+header .lab-site-nav a.nav-active,
+header .lab-site-nav a[aria-current="page"],
+header .lab-site-nav a[aria-current="location"],
+header .lab-site-nav a[aria-current="true"] {
+    background: #126bec;
+    color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 0 0 4px #126bec;
+    font-weight: 800;
+}
+.lab-page-location {
+    background: #16365c;
+    color: #fff;
+    border-bottom: 1px solid #254c78;
+}
+.lab-page-location-inner {
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-block: 8px;
+}
+.lab-page-location-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.4;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.lab-page-location-title svg {
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+}
+.lab-page-location-crumbs {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 12px;
+    color: #d2e3f6;
+}
+.lab-page-location-crumbs a:hover {
+    text-decoration: underline;
+}
+/* 新しい帯が存在するページだけ、旧パンくずを非表示にする */
+body:has(.lab-page-location) main nav[aria-label="パンくずリスト"] {
+    display: none;
+}
+@media (max-width: 1024px) {
+    header .lab-site-nav a.nav-active,
+    header .lab-site-nav a[aria-current="page"],
+    header .lab-site-nav a[aria-current="location"],
+    header .lab-site-nav a[aria-current="true"] {
+        box-shadow: none;
+        padding-inline: 12px;
+    }
+}
+@media (max-width: 780px) {
+    .lab-page-location-inner { min-height: 44px; }
+    .lab-page-location-title { font-size: 15px; }
+    .lab-page-location-crumbs { display: none; }
+}
+/* PAGE-LOCATION END */
