@@ -1,6 +1,5 @@
 /* Osa Lab — perspective and size perception demo.
- * The two cuboids are shown by their FRONT FACES only, so the viewer can
- * compare their apparent heights without seeing the top or side surfaces.
+ * 同じ人物画像を異なる距離に配置し、画面上の高さを比較する。
  */
 try {
     const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js');
@@ -107,20 +106,32 @@ try {
             new THREE.MeshBasicMaterial({ color: 0xffffff }));
     }
 
-    // Only draw each cuboid's front face: no visible top or side surfaces.
-    // The front faces still have different 3D distances and are perspective-projected.
+    // 人物画像を読み込み、画像本来の縦横比を保つ。
+    const personTexture = await new THREE.TextureLoader().loadAsync(
+        new URL('../images/home/objects/person.webp', import.meta.url).href
+    );
+    personTexture.colorSpace = THREE.SRGBColorSpace;
+    const personAspect = personTexture.image.width / personTexture.image.height;
+
     const faceGeometry = new THREE.PlaneGeometry(1, 1);
-    const outlineGeometry = new THREE.EdgesGeometry(faceGeometry);
-    function makeFace(color, outlineColor) {
+    const personMaterial = new THREE.MeshBasicMaterial({
+        map: personTexture,
+        transparent: true,
+        alphaTest: 0.05,
+        depthWrite: true,
+        toneMapped: false,
+        side: THREE.FrontSide
+    });
+
+    function makePerson() {
         const group = new THREE.Group();
-        group.add(new THREE.Mesh(faceGeometry,
-            new THREE.MeshBasicMaterial({ color, side: THREE.FrontSide })));
-        group.add(new THREE.LineSegments(outlineGeometry,
-            new THREE.LineBasicMaterial({ color: outlineColor })));
+        group.add(new THREE.Mesh(faceGeometry, personMaterial));
         return group;
     }
-    const blue = makeFace(0x2179f9, 0x0b397d);
-    const orange = makeFace(0xff9039, 0x96410b);
+
+    // 既存のドラッグ処理との互換性のため、内部変数名は維持する。
+    const blue = makePerson();
+    const orange = makePerson();
     scene.add(blue, orange);
     const emptyBlue = blue.clone();
     const emptyOrange = orange.clone();
@@ -132,12 +143,34 @@ try {
         px: document.getElementById('pxRange'),
         fov: document.getElementById('fovRange')
     };
+    // HTML側の既存ラベルを、人物版の表示に合わせる。
+    // output 要素やボタンのIDは変更しない。
+    for (const [id, label] of [['nearRange', '手前の人物の距離'], ['farRange', '奥の人物の距離']]) {
+        const element = document.querySelector(`label[for="${id}"]`);
+        if (element) {
+            const textNode = Array.from(element.childNodes).find(node =>
+                node.nodeType === Node.TEXT_NODE && node.textContent.trim()
+            );
+            if (textNode) textNode.textContent = label + ' ';
+        }
+    }
+    const heroBubble = document.querySelector('.floating-bubble');
+    if (heroBubble) {
+        for (const node of heroBubble.childNodes) {
+            if (node.nodeType === Node.TEXT_NODE) {
+                node.textContent = node.textContent.replace('どちらの直方体が大きく見える？', 'どちらの人物が大きく見える？');
+            }
+        }
+    }
+    const experienceIntro = document.querySelector('#experience .section-head p');
+    if (experienceIntro) {
+        experienceIntro.textContent = experienceIntro.textContent.replace('2本の直方体', '2人の人物');
+    }
+
     let background = true;
     let match = true;
 
-    // Initially, preserve the original layout: blue at x=-1.55 m and orange
-    // at x=+1.55 m, both standing on the floor. Drag either front face in the
-    // experiment canvas to move it into a partially overlapping position.
+    // 手前と奥の人物を左右に配置し、足元を床に合わせる。
     const initialPositions = {
         blue: { x: -1.55, bottom: 0 },
         orange: { x: 1.55, bottom: 0 }
@@ -150,7 +183,7 @@ try {
 
     function positionFace(face, copy, depth, apparentPx, key, focalPx) {
         const worldHeight = apparentPx * depth / focalPx;
-        const worldWidth = worldHeight * 0.35;
+        const worldWidth = worldHeight * personAspect;
         const position = positions[key];
         const horizontalMargin = 0.12;
         const verticalMargin = 0.12;
@@ -233,10 +266,7 @@ try {
         heroRenderer.render(scene, heroCamera);
     }
 
-    // Drag interaction: the two rectangles begin in their original separated
-    // positions. A user can drag either one horizontally or vertically to
-    // compare it against the other, including overlapping their front faces.
-    // Screen-pixel movement is converted to world units at the face's depth.
+    // 人物をドラッグして移動する。画面上の移動量を距離に応じて実空間の移動量に変換する。
     const canvas = renderer.domElement;
     canvas.style.touchAction = 'none';
     canvas.style.cursor = 'default';
@@ -246,7 +276,7 @@ try {
         const bounds = canvas.getBoundingClientRect();
         const mouseX = event.clientX - bounds.left;
         const mouseY = event.clientY - bounds.top;
-        // Check the near (blue) rectangle first: it occludes the far one.
+        // 手前の人物から判定する。
         for (const key of ['blue', 'orange']) {
             const face = visibleFaces[key];
             if (!face) continue;
@@ -319,7 +349,7 @@ try {
         active(withoutBtn, true);
         render();
     });
-    // 青とオレンジの直方体を同じ9mの距離に移動する
+    // 手前と奥の人物を同じ9mの距離に移動する
     const sameDistanceBtn = document.getElementById('sameDistance');
 
     sameDistanceBtn.addEventListener('click', () => {
@@ -351,16 +381,6 @@ try {
         active(withoutBtn, false);
         active(matchBtn, true);
         
-    // 青とオレンジの直方体を同じ9mの距離に移動する
-    const sameDistanceBtn = document.getElementById('sameDistance');
-    
-    sameDistanceBtn.addEventListener('click', () => {
-        control.near.value = 9;
-        control.far.value = 9;
-
-        render();
-    });
-
         matchBtn.textContent = '表示高さをそろえる ✓';
         render();
     });
@@ -381,5 +401,5 @@ try {
 } catch (error) {
     console.error('3D scene initialization failed:', error);
     const loading = document.getElementById('loading');
-    if (loading) loading.textContent = '3Dを表示できません。ネット接続とWebGL対応を確認してください。';
+    if (loading) loading.textContent = '3Dを表示できません。画像の配置・ネット接続・WebGL対応を確認してください。';
 }
