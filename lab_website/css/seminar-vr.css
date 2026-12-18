@@ -1,0 +1,101 @@
+/* VRゼミ専用。モーションゼミのカード・余白・配色を参考にしたデザイン。 */
+.vr-jump-links, .vr-next-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+}
+.vr-jump-links a {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 16px;
+    border: 1px solid #d2e3f8;
+    border-radius: 999px;
+    background: #fff;
+    color: #21518b;
+    font-size: 13px;
+    font-weight: 700;
+}
+.vr-jump-links a:hover { background: #edf5ff; border-color: var(--blue); }
+.vr-page .vr-section { padding: 72px 0 84px; scroll-margin-top: 120px; }
+.vr-section-alt { background: #f5f9ff; }
+.vr-page .section-head { margin-bottom: 32px; }
+.vr-page .section-head h2 { font-size: clamp(26px, 3vw, 38px); line-height: 1.4; }
+.vr-overview-grid, .vr-topic-grid, .vr-style-grid, .vr-demo-card {
+    display: grid;
+    gap: 24px;
+    align-items: stretch;
+}
+.vr-overview-grid { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+.vr-topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 24px; }
+.vr-style-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.vr-card {
+    min-width: 0;
+    background: #fff;
+    border: 1px solid #dce8f7;
+    border-radius: 22px;
+    padding: 28px 30px;
+    box-shadow: 0 13px 30px #1c4a7f0b;
+}
+.vr-card h3 { font-size: clamp(18px, 2vw, 23px); line-height: 1.45; margin: 10px 0 14px; }
+.vr-card p { font-size: 14px; color: #3a526e; line-height: 1.9; margin: 0 0 14px; }
+.vr-card p:last-child { margin-bottom: 0; }
+.vr-lead-card h3 { margin-top: 0; }
+.vr-stats-card { background: linear-gradient(160deg, #f3f8ff, #fff); }
+.vr-total { color: var(--navy); font-weight: 700; margin-top: 8px; }
+.vr-total strong { font-size: 36px; line-height: 1.2; color: var(--blue); }
+.vr-member-list, .vr-thesis-list { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
+.vr-member-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border: 1px solid #dce8f7;
+    border-radius: 14px;
+    background: #fff;
+    font-size: 14px;
+}
+.vr-member-list strong { color: var(--blue); white-space: nowrap; }
+.vr-thesis-list { margin-bottom: 20px; }
+.vr-thesis-list li {
+    position: relative;
+    padding: 14px 18px 14px 38px;
+    background: #f6faff;
+    border: 1px solid #e1ecf9;
+    border-radius: 14px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.65;
+}
+.vr-thesis-list li::before {
+    content: "";
+    position: absolute;
+    left: 18px;
+    top: 22px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--blue);
+}
+.vr-demo-card { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; }
+.vr-demo-figure { margin: 0; }
+.vr-demo-figure svg { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid #cbd9ec; }
+.vr-demo-figure figcaption { font-size: 12px; color: var(--sub); margin-top: 8px; }
+.vr-step-num { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 12px; background: #edf5ff; color: var(--blue); font-size: 14px; font-weight: 800; }
+/* 共通CSSに表示帯がまだ適用されていない環境でもVRページの帯を表示する。 */
+body:has(.vr-page) .lab-page-location { background: #16365c; color: #fff; }
+body:has(.vr-page) .lab-page-location-inner { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 12px; }
+body:has(.vr-page) .lab-page-location-title { display: flex; align-items: center; gap: 12px; font-size: 24px; font-weight: 800; }
+body:has(.vr-page) .lab-page-location-title svg { width: 26px; height: 26px; flex: 0 0 26px; }
+body:has(.vr-page) .lab-page-location-crumbs { display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; color: #d2e3f6; }
+body:has(.vr-page) header .lab-site-nav a.nav-active { background: #126bec; color: #fff; border-radius: 6px; padding: 7px 10px; }
+@media (max-width: 780px) {
+    .vr-pc-break { display: none; }
+    .vr-page .vr-section { padding: 48px 0 60px; }
+    .vr-overview-grid, .vr-topic-grid, .vr-style-grid, .vr-demo-card { grid-template-columns: 1fr; gap: 18px; }
+    .vr-card { padding: 22px 20px; }
+    body:has(.vr-page) .lab-page-location-inner { min-height: 56px; padding-block: 10px; }
+    body:has(.vr-page) .lab-page-location-title { font-size: 20px; }
+    body:has(.vr-page) .lab-page-location-crumbs { display: none; }
+}
