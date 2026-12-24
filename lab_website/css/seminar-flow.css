@@ -1,0 +1,87 @@
+/* ゼミ一覧専用：普段のゼミの進め方・雰囲気 */
+.seminar-flow-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.seminar-flow {
+    padding: 48px 0;
+    background: #f5f9ff;
+    scroll-margin-top: 100px;
+}
+.seminar-flow h2 {
+    font-size: clamp(25px, 3vw, 38px);
+    line-height: 1.45;
+    letter-spacing: -.035em;
+    margin: 8px 0 12px;
+}
+.seminar-flow-lead {
+    color: var(--sub, #5d7392);
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0 0 24px;
+}
+.seminar-flow-grid {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+.seminar-flow-card {
+    position: relative;
+    background: #fff;
+    border: 1px solid #dce8f7;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 13px 30px #1c4a7f0b;
+}
+.seminar-flow-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+.seminar-flow-card-top svg {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    color: var(--blue, #126bec);
+}
+.seminar-flow-card h3 {
+    font-size: clamp(18px, 2vw, 22px);
+    line-height: 1.5;
+    margin: 0 0 10px;
+}
+.seminar-flow-card p {
+    font-size: 14px;
+    color: var(--sub, #5d7392);
+    line-height: 1.9;
+    margin: 0;
+}
+.seminar-flow-message {
+    margin-top: 20px;
+    background: #16365c;
+    color: #fff;
+    border-radius: 18px;
+    padding: 24px 28px;
+}
+.seminar-flow-message h3 {
+    font-size: clamp(18px, 2.2vw, 24px);
+    line-height: 1.5;
+    margin: 0 0 8px;
+}
+.seminar-flow-message p {
+    color: #dceaff;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+@media (max-width: 780px) {
+    .seminar-flow { padding: 32px 0; }
+    .seminar-flow-grid { grid-template-columns: 1fr; gap: 14px; }
+    .seminar-flow-card, .seminar-flow-message { padding: 20px; }
+    .seminar-flow-jump { gap: 8px; }
+}
