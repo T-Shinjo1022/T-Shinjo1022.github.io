@@ -141,4 +141,9 @@
     flex-wrap: wrap;
     gap: 12px;
 }
+/* モーションゼミ写真の見切れ防止 */
+#motion .seminar-media {
+    object-fit: contain;
+    background: linear-gradient(135deg, #eef6ff, #f7fbff);
+}
 /* SEMINAR-DETAIL END */
