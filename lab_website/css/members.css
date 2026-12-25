@@ -218,6 +218,26 @@
 }
 
 
+/* 教員紹介ページへのリンク */
+
+.members-profile-link {
+    display: inline-flex;
+    margin-top: 20px;
+    padding: 10px 16px;
+    border: 1px solid #cfe1f7;
+    border-radius: 10px;
+    background: #edf5ff;
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 700;
+    transition: background 0.2s;
+}
+
+.members-profile-link:hover {
+    background: #dbeafe;
+}
+
+
 /* ========================================
    02. 学生メンバー
    ======================================== */
@@ -373,6 +393,7 @@
     margin: 8px 0 16px;
     color: var(--navy);
     font-size: 17px;
+    overflow-wrap: anywhere;
 }
 
 .members-seminar-card strong {
@@ -386,17 +407,28 @@
 }
 
 
-/* ゼミ紹介ページへのリンク */
+/* ゼミ詳細ページへのボタン */
 
 .members-seminar-card a {
+    display: block;
+    width: 100%;
     margin-top: 20px;
+    padding: 10px 8px;
+    border: 1px solid #dce8f7;
+    border-radius: 10px;
+    background: #edf5ff;
     color: var(--blue);
     font-size: 12px;
     font-weight: 700;
+    line-height: 1.6;
+    transition:
+        background 0.2s,
+        color 0.2s;
 }
 
 .members-seminar-card a:hover {
-    text-decoration: underline;
+    background: var(--blue);
+    color: #ffffff;
 }
 
 
@@ -415,47 +447,7 @@
 }
 
 
-/* ========================================
-   04. 研究テーマ
-   ======================================== */
-
-.members-theme-card {
-    display: grid;
-    grid-template-columns: 150px 1fr;
-    gap: 22px;
-    align-items: start;
-    max-width: 900px;
-    padding: 25px 28px;
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    background: #ffffff;
-    box-shadow: 0 12px 30px rgba(21, 65, 131, 0.055);
-}
-
-.members-theme-number {
-    padding-top: 8px;
-    color: var(--blue);
-    font-size: 10px;
-    font-weight: 850;
-    letter-spacing: 0.14em;
-}
-
-.members-theme-card h3 {
-    margin: 0 0 4px;
-    color: var(--ink);
-    font-size: 19px;
-    line-height: 1.5;
-}
-
-.members-theme-card p {
-    margin: 8px 0 0;
-    color: var(--sub);
-    font-size: 13px;
-    line-height: 1.9;
-}
-
-
-/* 注意書き */
+/* ゼミ兼任についての注意書き */
 
 .members-editor-note {
     margin: 16px 0 0;
@@ -465,7 +457,9 @@
 }
 
 
-/* 関連ページへのリンク */
+/* ========================================
+   関連ページへのリンク
+   ======================================== */
 
 .members-closing-actions {
     display: flex;
@@ -535,12 +529,6 @@
 
     .members-seminar-card strong {
         font-size: 32px;
-    }
-
-    .members-theme-card {
-        grid-template-columns: 1fr;
-        gap: 8px;
-        padding: 20px;
     }
 
     .members-closing-actions {
