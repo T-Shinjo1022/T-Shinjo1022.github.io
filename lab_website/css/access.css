@@ -239,7 +239,7 @@
 }
 
 .access-info-card {
-    padding: 12px 28px 24px;
+    padding: 12px 28px;
 }
 
 .access-details {
@@ -270,29 +270,6 @@
     font-size: 13px;
     line-height: 1.8;
     overflow-wrap: anywhere;
-}
-
-/* 総合研究棟2号館の外観写真 */
-.access-building-photo {
-    margin: 16px 0 0;
-    padding-top: 18px;
-    border-top: 1px solid #e7eef8;
-}
-
-.access-building-photo img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 16 / 10;
-    object-fit: cover;
-    border-radius: 12px;
-    border: 1px solid #dce8f7;
-}
-
-.access-building-photo figcaption {
-    margin-top: 8px;
-    color: var(--sub);
-    font-size: 12px;
-    text-align: right;
 }
 
 .access-confirm {
@@ -595,18 +572,13 @@
     }
 
     .access-info-card {
-        padding: 7px 18px 18px;
+        padding: 7px 18px;
     }
 
     .access-details > div {
         grid-template-columns: 1fr;
         gap: 4px;
         padding: 14px 0;
-    }
-
-    .access-building-photo {
-        margin-top: 12px;
-        padding-top: 14px;
     }
 
     .access-map-placeholder {
