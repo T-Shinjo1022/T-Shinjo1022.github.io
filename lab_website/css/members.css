@@ -301,7 +301,122 @@
 
 
 /* ========================================
-   03. 研究テーマ
+   03. ゼミ別メンバー構成
+   ======================================== */
+
+
+/* ゼミ所属の延べ人数 */
+
+.members-seminar-total {
+    margin-bottom: 24px;
+    padding: 24px;
+    background: #eaf3ff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.members-seminar-total p {
+    margin: 0;
+    color: var(--sub);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.members-seminar-total strong {
+    color: var(--blue);
+    font-size: 52px;
+    line-height: 1.4;
+}
+
+.members-seminar-total strong span {
+    margin-left: 5px;
+    font-size: 18px;
+}
+
+
+/* ゼミ別カード配置 */
+
+.members-seminar-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+
+/* ゼミ別人数カード */
+
+.members-seminar-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 36px 16px 24px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--blue);
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(21, 65, 131, 0.06);
+    transition:
+        transform 0.2s,
+        box-shadow 0.2s;
+}
+
+.members-seminar-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(21, 65, 131, 0.12);
+}
+
+.members-seminar-card h3 {
+    flex: 1;
+    margin: 8px 0 16px;
+    color: var(--navy);
+    font-size: 17px;
+}
+
+.members-seminar-card strong {
+    color: var(--blue);
+    font-size: 40px;
+}
+
+.members-seminar-card strong span {
+    margin-left: 4px;
+    font-size: 15px;
+}
+
+
+/* ゼミ紹介ページへのリンク */
+
+.members-seminar-card a {
+    margin-top: 20px;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.members-seminar-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* 新設ゼミのバッジ */
+
+.members-new-badge {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+
+/* ========================================
+   04. 研究テーマ
    ======================================== */
 
 .members-theme-card {
@@ -339,10 +454,14 @@
     line-height: 1.9;
 }
 
+
+/* 注意書き */
+
 .members-editor-note {
     margin: 16px 0 0;
-    color: #71849b;
-    font-size: 11px;
+    color: var(--sub);
+    font-size: 12px;
+    line-height: 1.8;
 }
 
 
@@ -401,6 +520,23 @@
         gap: 12px;
     }
 
+    .members-seminar-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .members-seminar-card {
+        padding: 36px 10px 20px;
+    }
+
+    .members-seminar-card h3 {
+        font-size: 14px;
+    }
+
+    .members-seminar-card strong {
+        font-size: 32px;
+    }
+
     .members-theme-card {
         grid-template-columns: 1fr;
         gap: 8px;
@@ -431,7 +567,8 @@
         gap: 8px;
     }
 
-    .members-total strong {
+    .members-total strong,
+    .members-seminar-total strong {
         font-size: 44px;
     }
 
@@ -445,6 +582,10 @@
 
     .members-count-card strong {
         font-size: 30px;
+    }
+
+    .members-seminar-card a {
+        font-size: 11px;
     }
 
     .members-closing-actions {
