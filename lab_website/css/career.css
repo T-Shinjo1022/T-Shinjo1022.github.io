@@ -197,16 +197,18 @@
     font-weight: 750;
 }
 
+/* 進学・就職の2カラムグリッド */
 .career-example-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
 }
 
 .career-example {
     position: relative;
     min-height: 240px;
-    padding: 27px;
+    padding: 30px;
     border: 1px solid #dce8f7;
     border-radius: 18px;
     background: #fff;
@@ -236,14 +238,41 @@
 .career-example h3 {
     margin: 0 0 7px;
     color: #102541;
-    font-size: 19px;
+    font-size: 21px;
 }
 
-.career-example p {
-    margin: 0 0 10px;
+.career-example__lead {
+    margin: 0 0 22px;
     color: #60768f;
-    font-size: 12px;
+    font-size: 13px;
     line-height: 1.8;
+}
+
+/* 年度別グループとリスト */
+.career-year-group {
+    padding-top: 14px;
+    margin-top: 14px;
+    border-top: 1px solid #e6effa;
+}
+
+.career-year-title {
+    margin: 0 0 8px;
+    color: #126bec;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .04em;
+}
+
+.career-list {
+    margin: 0;
+    padding-left: 1.25em;
+    color: #102541;
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+.career-list li + li {
+    margin-top: 2px;
 }
 
 .career-route-list {
@@ -364,6 +393,10 @@
         width: 76px;
         border-radius: 17px;
         font-size: 14px;
+    }
+
+    .career-example {
+        padding: 22px;
     }
 
     .career-route {
