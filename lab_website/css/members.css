@@ -1,11 +1,27 @@
-/* Members page styles. Shared layout, colors, navigation and footer use css/style.css. */
+
+/* ========================================
+   メンバーページ専用CSS
+   ======================================== */
+
+
+/* ページタイトル・キャッチコピー */
+
 .members-hero {
     position: relative;
     overflow: hidden;
     padding: 66px 0 58px;
     background:
-        radial-gradient(ellipse at 88% 18%, rgba(83, 187, 255, .19), transparent 38%),
-        linear-gradient(145deg, #f5faff 0%, #edf5ff 58%, #fff 100%);
+        radial-gradient(
+            ellipse at 88% 18%,
+            rgba(83, 187, 255, 0.19),
+            transparent 38%
+        ),
+        linear-gradient(
+            145deg,
+            #f5faff 0%,
+            #edf5ff 58%,
+            #ffffff 100%
+        );
 }
 
 .members-hero::after {
@@ -15,9 +31,11 @@
     height: 390px;
     right: -190px;
     bottom: -280px;
-    border: 1px solid rgba(18, 107, 236, .14);
+    border: 1px solid rgba(18, 107, 236, 0.14);
     border-radius: 50%;
-    box-shadow: 0 0 0 55px rgba(18, 107, 236, .035), 0 0 0 110px rgba(18, 107, 236, .025);
+    box-shadow:
+        0 0 0 55px rgba(18, 107, 236, 0.035),
+        0 0 0 110px rgba(18, 107, 236, 0.025);
     pointer-events: none;
 }
 
@@ -31,7 +49,7 @@
     color: var(--navy);
     font-size: clamp(34px, 5.2vw, 58px);
     line-height: 1.35;
-    letter-spacing: .025em;
+    letter-spacing: 0.025em;
 }
 
 .members-hero-lead {
@@ -41,6 +59,9 @@
     font-size: 15px;
     line-height: 1.9;
 }
+
+
+/* ページ内メニュー */
 
 .members-jump-links {
     display: flex;
@@ -56,39 +77,54 @@
     padding: 8px 16px;
     border: 1px solid #cfe1f7;
     border-radius: 999px;
-    background: rgba(255, 255, 255, .8);
+    background: rgba(255, 255, 255, 0.8);
     color: #245b9e;
     font-size: 12px;
     font-weight: 750;
-    transition: background .2s, border-color .2s, transform .2s;
+    transition:
+        background 0.2s,
+        border-color 0.2s,
+        transform 0.2s;
 }
 
 .members-jump-links a:hover {
     transform: translateY(-2px);
     border-color: #8dbcf2;
-    background: #fff;
+    background: #ffffff;
 }
+
+
+/* セクション共通 */
 
 .members-section {
     padding-top: 68px;
     padding-bottom: 72px;
+    scroll-margin-top: 100px;
 }
 
 .members-section-alt {
     background: var(--pale);
 }
 
+
+/* ========================================
+   01. 教員紹介
+   ======================================== */
+
 .members-person-card {
     display: grid;
-    grid-template-columns: minmax(220px, .72fr) 1.28fr;
+    grid-template-columns: minmax(220px, 0.72fr) 1.28fr;
     gap: 30px;
     max-width: 900px;
     padding: 24px;
     border: 1px solid var(--line);
     border-radius: 22px;
-    background: #fff;
-    box-shadow: 0 14px 38px rgba(21, 65, 131, .07);
+    background: #ffffff;
+    box-shadow: 0 14px 38px rgba(21, 65, 131, 0.07);
 }
+
+
+/* 教員写真 */
 
 .members-person-visual {
     display: flex;
@@ -97,12 +133,22 @@
     align-items: center;
     justify-content: center;
     gap: 10px;
+    overflow: hidden;
     border: 1px dashed #b9d2ef;
     border-radius: 16px;
     background: linear-gradient(145deg, #f3f8ff, #eaf3ff);
     color: #6482a6;
     font-size: 12px;
     font-weight: 700;
+}
+
+.members-person-visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 15px;
 }
 
 .members-placeholder-icon {
@@ -112,11 +158,14 @@
     place-items: center;
     border: 1px solid #c5daf2;
     border-radius: 50%;
-    background: #fff;
+    background: #ffffff;
     color: var(--blue);
     font-size: 24px;
     font-weight: 400;
 }
+
+
+/* 教員プロフィール */
 
 .members-person-content {
     align-self: center;
@@ -127,12 +176,10 @@
     color: var(--blue);
     font-size: 10px;
     font-weight: 850;
-    letter-spacing: .16em;
+    letter-spacing: 0.16em;
 }
 
-.members-person-content h3,
-.members-student-card h3,
-.members-theme-card h3 {
+.members-person-content h3 {
     margin: 9px 0 4px;
     color: var(--ink);
     font-size: 23px;
@@ -170,77 +217,207 @@
     color: var(--ink);
 }
 
-.members-student-grid {
+
+/* ========================================
+   02. 学生メンバー
+   ======================================== */
+
+
+/* 学生の合計人数 */
+
+.members-total {
+    background: #eaf3ff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.members-total p {
+    margin: 0;
+    color: var(--sub);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.members-total strong {
+    color: var(--blue);
+    font-size: 52px;
+    line-height: 1.4;
+}
+
+.members-total strong span {
+    margin-left: 5px;
+    font-size: 18px;
+}
+
+
+/* 学年別のカード配置 */
+
+.members-count-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-    max-width: 900px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 18px;
 }
 
-.members-student-card {
-    min-height: 250px;
-    padding: 22px;
+
+/* 学年別の人数カード */
+
+.members-count-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #ffffff;
     border: 1px solid var(--line);
     border-radius: 18px;
-    background: #fff;
-    box-shadow: 0 12px 30px rgba(21, 65, 131, .055);
+    padding: 26px 16px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(21, 65, 131, 0.06);
 }
 
-.members-student-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.members-student-mark {
-    display: grid;
-    width: 38px;
-    height: 38px;
-    place-items: center;
-    border-radius: 12px;
-    background: #eaf3ff;
-    color: #246bc2;
-    font-size: 12px;
-    font-weight: 850;
-}
-
-.members-student-card h3 {
-    margin-top: 22px;
-    font-size: 19px;
-}
-
-.members-student-year {
+.members-count-card h3 {
     margin: 0;
-    color: var(--sub);
-    font-size: 12px;
-}
-
-.members-student-topic {
-    margin-top: 20px;
-    padding-top: 15px;
-    border-top: 1px solid #edf2f9;
-}
-
-.members-student-topic span,
-.members-theme-number {
     color: var(--blue);
-    font-size: 10px;
-    font-weight: 850;
-    letter-spacing: .14em;
+    font-size: 28px;
 }
 
-.members-student-topic p {
-    margin: 7px 0 0;
-    color: var(--ink);
+.members-count-card p {
+    flex: 1;
+    margin: 5px 0 15px;
+    color: var(--sub);
     font-size: 13px;
 }
 
-.members-photo-note,
-.members-editor-note {
-    margin: 16px 0 0;
-    color: #71849b;
-    font-size: 11px;
+.members-count-card strong {
+    color: var(--navy);
+    font-size: 36px;
 }
+
+.members-count-card strong span {
+    margin-left: 4px;
+    font-size: 15px;
+}
+
+
+/* ========================================
+   03. ゼミ別メンバー構成
+   ======================================== */
+
+
+/* ゼミ所属の延べ人数 */
+
+.members-seminar-total {
+    margin-bottom: 24px;
+    padding: 24px;
+    background: #eaf3ff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.members-seminar-total p {
+    margin: 0;
+    color: var(--sub);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.members-seminar-total strong {
+    color: var(--blue);
+    font-size: 52px;
+    line-height: 1.4;
+}
+
+.members-seminar-total strong span {
+    margin-left: 5px;
+    font-size: 18px;
+}
+
+
+/* ゼミ別カード配置 */
+
+.members-seminar-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+
+/* ゼミ別人数カード */
+
+.members-seminar-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 36px 16px 24px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--blue);
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(21, 65, 131, 0.06);
+    transition:
+        transform 0.2s,
+        box-shadow 0.2s;
+}
+
+.members-seminar-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(21, 65, 131, 0.12);
+}
+
+.members-seminar-card h3 {
+    flex: 1;
+    margin: 8px 0 16px;
+    color: var(--navy);
+    font-size: 17px;
+}
+
+.members-seminar-card strong {
+    color: var(--blue);
+    font-size: 40px;
+}
+
+.members-seminar-card strong span {
+    margin-left: 4px;
+    font-size: 15px;
+}
+
+
+/* ゼミ紹介ページへのリンク */
+
+.members-seminar-card a {
+    margin-top: 20px;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.members-seminar-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* 新設ゼミのバッジ */
+
+.members-new-badge {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+
+/* ========================================
+   04. 研究テーマ
+   ======================================== */
 
 .members-theme-card {
     display: grid;
@@ -251,17 +428,23 @@
     padding: 25px 28px;
     border: 1px solid var(--line);
     border-radius: 18px;
-    background: #fff;
-    box-shadow: 0 12px 30px rgba(21, 65, 131, .055);
+    background: #ffffff;
+    box-shadow: 0 12px 30px rgba(21, 65, 131, 0.055);
 }
 
 .members-theme-number {
     padding-top: 8px;
+    color: var(--blue);
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 0.14em;
 }
 
 .members-theme-card h3 {
-    margin-top: 0;
+    margin: 0 0 4px;
+    color: var(--ink);
     font-size: 19px;
+    line-height: 1.5;
 }
 
 .members-theme-card p {
@@ -270,6 +453,19 @@
     font-size: 13px;
     line-height: 1.9;
 }
+
+
+/* 注意書き */
+
+.members-editor-note {
+    margin: 16px 0 0;
+    color: var(--sub);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* 関連ページへのリンク */
 
 .members-closing-actions {
     display: flex;
@@ -281,7 +477,13 @@
     white-space: nowrap;
 }
 
+
+/* ========================================
+   スマートフォン対応
+   ======================================== */
+
 @media (max-width: 780px) {
+
     .members-hero {
         padding: 48px 0 44px;
     }
@@ -313,12 +515,26 @@
         padding: 4px 3px 8px;
     }
 
-    .members-student-grid {
-        grid-template-columns: 1fr;
+    .members-count-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
     }
 
-    .members-student-card {
-        min-height: 0;
+    .members-seminar-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .members-seminar-card {
+        padding: 36px 10px 20px;
+    }
+
+    .members-seminar-card h3 {
+        font-size: 14px;
+    }
+
+    .members-seminar-card strong {
+        font-size: 32px;
     }
 
     .members-theme-card {
@@ -332,7 +548,11 @@
     }
 }
 
+
+/* 小さいスマートフォンへの対応 */
+
 @media (max-width: 480px) {
+
     .members-jump-links {
         gap: 7px;
     }
@@ -345,6 +565,27 @@
     .members-info-list div {
         grid-template-columns: 88px 1fr;
         gap: 8px;
+    }
+
+    .members-total strong,
+    .members-seminar-total strong {
+        font-size: 44px;
+    }
+
+    .members-count-card {
+        padding: 20px 10px;
+    }
+
+    .members-count-card h3 {
+        font-size: 24px;
+    }
+
+    .members-count-card strong {
+        font-size: 30px;
+    }
+
+    .members-seminar-card a {
+        font-size: 11px;
     }
 
     .members-closing-actions {

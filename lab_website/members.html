@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -5,13 +6,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="長研究室の教員・学生メンバーと研究テーマを紹介します。">
     <title>メンバー | 長研究室</title>
+
     <link rel="stylesheet" href="css/style.css?v=page-location-5">
     <link rel="stylesheet" href="css/members.css">
+
     <script src="js/common.js" defer></script>
 </head>
+
 <body>
+
+    <!-- 共通ヘッダー -->
     <header>
         <div class="head-inner">
+
             <a class="brand" href="index.html" aria-label="長研究室 ホームへ">
                 <span class="brand-mark" aria-hidden="true"></span>
                 <span>
@@ -19,7 +26,16 @@
                     <small>OSA LABORATORY · YAMAGUCHI UNIVERSITY</small>
                 </span>
             </a>
-            <button class="mobile-button" id="menuButton" aria-expanded="false" aria-controls="navigation" aria-label="メニューを開く">☰</button>
+
+            <button class="mobile-button"
+                    id="menuButton"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="navigation"
+                    aria-label="メニューを開く">
+                ☰
+            </button>
+
             <nav class="nav lab-site-nav" id="navigation" aria-label="メインナビゲーション">
                 <a href="index.html">ホーム</a>
                 <a href="lab.html">研究室紹介</a>
@@ -32,129 +48,350 @@
                 <a href="join.html">配属希望の方へ</a>
                 <a href="access.html">お問い合わせ</a>
             </nav>
+
         </div>
     </header>
 
+    <!-- ページの現在地 -->
     <div class="lab-page-location">
         <div class="container lab-page-location-inner">
+
             <div class="lab-page-location-title">
                 <span aria-hidden="true">✦</span>
                 <span>メンバー</span>
             </div>
+
             <nav class="lab-page-location-crumbs" aria-label="現在のページ">
                 <a href="index.html">ホーム</a>
                 <span aria-hidden="true">/</span>
                 <span aria-current="page">メンバー</span>
             </nav>
+
         </div>
     </div>
 
     <main>
+
+        <!-- ページタイトル・キャッチコピー -->
         <section class="members-hero">
             <div class="container members-hero-inner">
-                <span class="eyebrow"><i></i> MEMBERS &amp; RESEARCH</span>
-                <h1>それぞれの視点が、<br><span class="blue-span">研究をつくる。</span></h1>
-                <p class="members-hero-lead">長研究室で活動する教員・学生と、それぞれの研究テーマを紹介します。</p>
+
+                <span class="eyebrow">
+                    <i></i> MEMBERS &amp; RESEARCH
+                </span>
+
+                <h1>
+                    それぞれの視点が、<br>
+                    <span class="blue-span">研究をつくる。</span>
+                </h1>
+
+                <p class="members-hero-lead">
+                    長研究室で活動する教員・学生と、それぞれの研究テーマを紹介します。
+                </p>
+
                 <nav class="members-jump-links" aria-label="ページ内メニュー">
                     <a href="#faculty">教員紹介</a>
                     <a href="#students">学生紹介</a>
+                    <a href="#seminar-members">ゼミ別人数</a>
                     <a href="#research">研究テーマ</a>
                 </nav>
+
             </div>
         </section>
+
+
+        <!-- ========================================
+             01. 教員紹介
+             ======================================== -->
 
         <section class="section members-section" id="faculty">
             <div class="container">
+
                 <div class="section-head">
                     <div class="micro">01 / FACULTY</div>
                     <h2>教員<span class="blue-span">紹介</span></h2>
-                    <p>研究室を担当する教員を紹介します。氏名・役職・専門分野などは確認後に掲載します。</p>
+                    <p>研究室を担当する教員を紹介します。</p>
                 </div>
+
                 <article class="members-person-card">
-                    <div class="members-person-visual" aria-label="教員写真の掲載予定欄">
-                        <span class="members-placeholder-icon" aria-hidden="true">＋</span>
+
+                    <!-- 教員写真 -->
+                    <div class="members-person-visual">
+                        <span class="members-placeholder-icon" aria-hidden="true">
+                            ＋
+                        </span>
                         <span>写真 [要確認]</span>
                     </div>
+
+                    <!-- 教員プロフィール -->
                     <div class="members-person-content">
+
                         <span class="members-label">FACULTY</span>
-                        <h3>[氏名：長　篤志]</h3>
-                        <p class="members-role">[役職：教授]</p>
+
+                        <h3>[氏名：要確認]</h3>
+
+                        <p class="members-role">
+                            [役職：要確認]
+                        </p>
+
                         <dl class="members-info-list">
-                            <div><dt>専門分野</dt><dd>[視覚工学・デザイン工学・動画像処理]</dd></div>
-                            <div><dt>研究内容</dt><dd>[要確認]</dd></div>
+
+                            <div>
+                                <dt>専門分野</dt>
+                                <dd>[要確認]</dd>
+                            </div>
+
+                            <div>
+                                <dt>研究内容</dt>
+                                <dd>[要確認]</dd>
+                            </div>
+
                         </dl>
+
                     </div>
+
                 </article>
+
             </div>
         </section>
+
+
+        <!-- ========================================
+             02. 学生メンバー
+             ======================================== -->
 
         <section class="section members-section members-section-alt" id="students">
             <div class="container">
+
                 <div class="section-head">
                     <div class="micro">02 / STUDENTS</div>
-                    <h2>学生<span class="blue-span">紹介</span></h2>
-                    <p>学生メンバーを学年ごとに紹介する予定です。学年・氏名・研究テーマは確認後に追加します。</p>
+                    <h2>学生<span class="blue-span">メンバー</span></h2>
+                    <p>学年別の学生メンバー構成を紹介します。</p>
                 </div>
-                <div class="members-student-grid">
-                    <article class="members-student-card">
-                        <div class="members-student-top">
-                            <span class="members-student-mark" aria-hidden="true">01</span>
-                            <span class="members-label">STUDENT</span>
-                        </div>
-                        <h3>[氏名：要確認]</h3>
-                        <p class="members-student-year">[学年：要確認]</p>
-                        <div class="members-student-topic">
-                            <span>RESEARCH THEME</span>
-                            <p>[研究テーマ：要確認]</p>
-                        </div>
-                        <p class="members-photo-note">写真の掲載 [要確認]</p>
+
+                <!-- 学生の合計人数 -->
+                <div class="members-total">
+                    <p>学生メンバー合計</p>
+                    <strong>16<span>名</span></strong>
+                </div>
+
+                <!-- 学年別の人数 -->
+                <div class="members-count-grid">
+
+                    <!-- 学部4年生 -->
+                    <article class="members-count-card">
+                        <h3>B4</h3>
+                        <p>学部4年生</p>
+                        <strong>5<span>名</span></strong>
                     </article>
+
+                    <!-- 修士1年生 -->
+                    <article class="members-count-card">
+                        <h3>M1</h3>
+                        <p>修士1年生</p>
+                        <strong>4<span>名</span></strong>
+                    </article>
+
+                    <!-- 修士2年生 -->
+                    <article class="members-count-card">
+                        <h3>M2</h3>
+                        <p>修士2年生</p>
+                        <strong>6<span>名</span></strong>
+                    </article>
+
+                    <!-- 博士後期課程2年生 -->
+                    <article class="members-count-card">
+                        <h3>D2</h3>
+                        <p>博士後期課程2年生</p>
+                        <strong>1<span>名</span></strong>
+                    </article>
+
                 </div>
-                <p class="members-editor-note">※実際の在籍者情報を確認後、学年ごとにカードを追加・整理します。</p>
+
             </div>
         </section>
 
-        <section class="section members-section" id="research">
+
+        <!-- ========================================
+             03. ゼミ別メンバー構成
+             ======================================== -->
+
+        <section class="section members-section" id="seminar-members">
             <div class="container">
+
                 <div class="section-head">
-                    <div class="micro">03 / RESEARCH THEMES</div>
-                    <h2>研究<span class="blue-span">テーマ</span></h2>
-                    <p>メンバーが取り組む研究テーマを紹介します。テーマ名や説明文は、内容を確認してから掲載します。</p>
+                    <div class="micro">03 / SEMINAR MEMBERS</div>
+                    <h2>ゼミ別<span class="blue-span">メンバー構成</span></h2>
+
+                    <p>
+                        各ゼミの所属人数を紹介します。
+                    </p>
                 </div>
+
+                <!-- ゼミ所属の延べ人数 -->
+                <div class="members-seminar-total">
+                    <p>ゼミ所属の延べ人数</p>
+                    <strong>17<span>名</span></strong>
+                </div>
+
+                <!-- ゼミ別人数カード -->
+                <div class="members-seminar-grid">
+
+                    <!-- デザインゼミ -->
+                    <article class="members-seminar-card">
+
+                        <h3>デザインゼミ</h3>
+
+                        <strong>5<span>名</span></strong>
+
+                        <a href="seminar/design.html">
+                            ゼミ紹介を見る →
+                        </a>
+
+                    </article>
+
+                    <!-- モーションゼミ -->
+                    <article class="members-seminar-card">
+
+                        <h3>モーションゼミ</h3>
+
+                        <strong>4<span>名</span></strong>
+
+                        <a href="seminar/motion.html">
+                            ゼミ紹介を見る →
+                        </a>
+
+                    </article>
+
+                    <!-- VRゼミ -->
+                    <article class="members-seminar-card">
+
+                        <h3>VRゼミ</h3>
+
+                        <strong>7<span>名</span></strong>
+
+                        <a href="seminar/vr.html">
+                            ゼミ紹介を見る →
+                        </a>
+
+                    </article>
+
+                    <!-- シャープニングゼミ -->
+                    <article class="members-seminar-card">
+
+                        <span class="members-new-badge">
+                            新設
+                        </span>
+
+                        <h3>シャープニングゼミ</h3>
+
+                        <strong>1<span>名</span></strong>
+
+                        <a href="seminar/m-sharp.html">
+                            ゼミ紹介を見る →
+                        </a>
+
+                    </article>
+
+                </div>
+
+                <!-- 兼任についての注意書き -->
+                <p class="members-editor-note">
+                    ※複数のゼミに所属する学生がいるため、
+                    ゼミ別の人数の合計と学生の総人数は異なります。
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- ========================================
+             04. 研究テーマ
+             ======================================== -->
+
+        <section class="section members-section members-section-alt" id="research">
+            <div class="container">
+
+                <div class="section-head">
+                    <div class="micro">04 / RESEARCH THEMES</div>
+                    <h2>研究<span class="blue-span">テーマ</span></h2>
+
+                    <p>
+                        メンバーが取り組む研究テーマを紹介します。
+                        テーマ名や説明文は、内容を確認してから掲載します。
+                    </p>
+                </div>
+
                 <article class="members-theme-card">
-                    <div class="members-theme-number">RESEARCH 01</div>
+
+                    <div class="members-theme-number">
+                        RESEARCH 01
+                    </div>
+
                     <div>
                         <h3>[研究テーマ名：要確認]</h3>
                         <p>[研究内容・目的・取り組み：要確認]</p>
                     </div>
+
                 </article>
-                <p class="members-editor-note">※研究テーマの数や分類は、実際の内容に合わせて調整します。</p>
+
+                <p class="members-editor-note">
+                    ※研究テーマの数や分類は、実際の内容に合わせて調整します。
+                </p>
+
             </div>
         </section>
 
+
+        <!-- 関連ページへの案内 -->
         <section class="closing members-closing">
             <div class="container closing-grid">
+
                 <div>
-                    <div class="micro closing-eyebrow">EXPLORE OSA LABORATORY</div>
+
+                    <div class="micro closing-eyebrow">
+                        EXPLORE OSA LABORATORY
+                    </div>
+
                     <h2>研究室の活動や研究成果もご覧ください。</h2>
-                    <p>研究室紹介やゼミ、これまでの研究成果について紹介しています。</p>
+
+                    <p>
+                        研究室紹介やゼミ、これまでの研究成果について紹介しています。
+                    </p>
+
                 </div>
+
                 <div class="members-closing-actions">
-                    <a class="btn-ghost" href="lab.html">研究室紹介へ ↗</a>
-                    <a class="btn-ghost" href="papers.html">論文・研究業績へ ↗</a>
+
+                    <a class="btn-ghost" href="lab.html">
+                        研究室紹介へ ↗
+                    </a>
+
+                    <a class="btn-ghost" href="papers.html">
+                        論文・研究業績へ ↗
+                    </a>
+
                 </div>
+
             </div>
         </section>
+
     </main>
 
+
+    <!-- 共通フッター -->
     <footer>
         <div class="container foot">
+
             <div>
                 <strong>長研究室 OSA LABORATORY</strong>
                 <p>山口大学 · 知能情報工学科</p>
             </div>
-            <small>© 2026 Osa Laboratory. Members page prototype.</small>
+
+            <small>© 2026 Osa Laboratory.</small>
+
         </div>
     </footer>
+
 </body>
 </html>
